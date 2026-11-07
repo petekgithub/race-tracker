@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-04T14:56:13.255507",
-  "count": 1097,
+  "updated": "2026-11-07T13:37:18.549694",
+  "count": 1118,
   "races": [
     {
       "date": "2026-11-05",
@@ -551,7 +551,7 @@
       "type": "road",
       "link": "https://apphurra.com/etkinlik/bakirkoy-belediyesi-24-kasim-ogretmenler-gunu-kosusu-2025",
       "is_turkey": true,
-      "notes": "🇹🇷"
+      "notes": "🇹🇷İPTAL!"
     },
     {
       "date": "2026-11-22",
@@ -767,7 +767,7 @@
       ],
       "status": "confirmed",
       "type": "road",
-      "link": "https://kosu.taf.org.tr/index.php",
+      "link": "https://kosu.taf.org.tr/10-gobeklitepe-yari-maratonu",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -817,10 +817,12 @@
       "date": "2026-12-12",
       "name": "Kadıköy City Race",
       "location": "İstanbul, Kadıköy",
-      "distances": [],
+      "distances": [
+        "10K"
+      ],
       "status": "confirmed",
       "type": "orienteering",
-      "link": "https://www.maceraekibi.com/etkinlikler",
+      "link": "https://www.maceraekibi.com/kadikoy-city-race",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -1237,7 +1239,7 @@
     },
     {
       "date": "2027-02-06",
-      "name": "St Paultra Trail Run",
+      "name": "St Paul Ultra Trail",
       "location": "Antalya, Köprülü Kanyon",
       "distances": [
         "14K",
@@ -1246,7 +1248,7 @@
       ],
       "status": "confirmed",
       "type": "trail",
-      "link": "https://www.instagram.com/stpaultrailrun/",
+      "link": "https://www.stpaultrailrun.com/",
       "is_turkey": true,
       "notes": "🇹🇷 ITRA √"
     },
@@ -1402,7 +1404,7 @@
       "type": "road",
       "link": "https://www.napolirunning.com/?lang=en#",
       "is_turkey": false,
-      "notes": ""
+      "notes": "SuperHalfs EUROPA"
     },
     {
       "date": "2027-02-22",
@@ -1607,6 +1609,20 @@
       "link": "https://lidyakralyolutrail.com/",
       "is_turkey": false,
       "notes": "√"
+    },
+    {
+      "date": "2027-03-14",
+      "name": "Warsaw Half Marathon",
+      "location": "Polonya",
+      "distances": [
+        "5K",
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://polmaratonwarszawski.com/en/",
+      "is_turkey": false,
+      "notes": "SuperHalfs EUROPA"
     },
     {
       "date": "2027-03-14",
@@ -1820,6 +1836,19 @@
       "link": "https://www.adanabackyardultra.com/",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Türk Ocakları Yol Koşusu",
+      "location": "Ankara",
+      "distances": [
+        "TBC"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://merbespor.com/event/turk-ocaklari-yol-kosusu-2026/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-03-28",
@@ -2037,6 +2066,17 @@
       "notes": "*UTMBWS*"
     },
     {
+      "date": "2027-04-08",
+      "name": "HYROX PARIS",
+      "location": "Fransa",
+      "distances": [],
+      "status": "confirmed",
+      "type": "other",
+      "link": "https://hyrox.com/event/hyrox-paris-grand-palais-s26-27/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
       "date": "2027-04-09",
       "name": "Hiroshima Ultra-Trail by UTMB",
       "location": "Japonya",
@@ -2154,7 +2194,7 @@
       "type": "road",
       "link": "https://bgdmarathon.org/",
       "is_turkey": false,
-      "notes": ""
+      "notes": "SuperHalfs EUROPA"
     },
     {
       "date": "2027-04-17",
@@ -2204,6 +2244,23 @@
       "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
+      "date": "2027-04-18",
+      "name": "Vienna City Marathon",
+      "location": "Avusturya",
+      "distances": [
+        "5K",
+        "10K",
+        "21K",
+        "42K",
+        "Relay"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.vienna-marathon.com/",
+      "is_turkey": false,
+      "notes": "SuperHalfs EUROPA"
+    },
+    {
       "date": "2027-04-19",
       "name": "Boston Marathon",
       "location": "ABD",
@@ -2230,7 +2287,7 @@
       "type": "trail",
       "link": "https://canyons.utmb.world/",
       "is_turkey": false,
-      "notes": "*UTMBWS*"
+      "notes": "*UTMBWSM*"
     },
     {
       "date": "2027-04-23",
@@ -2368,9 +2425,23 @@
       ],
       "status": "confirmed",
       "type": "road",
-      "link": "https://kosuturkiye.com/uluslararasi-yalikavak-yari-maratonu/",
+      "link": "https://r2r.com.tr/etkinlik/uluslararasi-yalikavak-yari-maratonu-cyls",
       "is_turkey": true,
       "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "Bilkent Yol Koşusu",
+      "location": "Ankara",
+      "distances": [
+        "4.5K",
+        "9K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://r2r.com.tr/etkinlik/bilkent-yol-kosusu-7yhr",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-04-25",
@@ -2479,6 +2550,19 @@
     },
     {
       "date": "2027-05-02",
+      "name": "Run Atakule",
+      "location": "Ankara",
+      "distances": [
+        "1.6K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://r2r.com.tr/etkinlik/run-atakule-b6zq",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-02",
       "name": "Prague Marathon",
       "location": "Çekya",
       "distances": [
@@ -2543,6 +2627,22 @@
       "notes": ""
     },
     {
+      "date": "2027-05-06",
+      "name": "Skyrunning European Championships",
+      "location": "İspanya",
+      "distances": [
+        "3",
+        "5VK",
+        "26K",
+        "65K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.skyrunning.com/2027-skyrunning-european-championships/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
       "date": "2027-05-08",
       "name": "Nefes Ultra",
       "location": "Bursa, Dağyenice",
@@ -2603,6 +2703,17 @@
       "status": "confirmed",
       "type": "trail",
       "link": "https://corfumountaintrail.com/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-05-08",
+      "name": "Giro d’Italia",
+      "location": "İtalya",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://www.giroditalia.it/en/",
       "is_turkey": false,
       "notes": ""
     },
@@ -2714,6 +2825,22 @@
       "notes": "*UTMBWS*"
     },
     {
+      "date": "2027-05-16",
+      "name": "Riga Marathon",
+      "location": "Letonya",
+      "distances": [
+        "6K",
+        "10K",
+        "21K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://rimirigamarathon.com/en/",
+      "is_turkey": false,
+      "notes": "SuperHalfs EUROPA"
+    },
+    {
       "date": "2027-05-21",
       "name": "Ohrid Ultra Trail",
       "location": "Makedonya",
@@ -2790,6 +2917,19 @@
       "notes": ""
     },
     {
+      "date": "2027-05-23",
+      "name": "10K Paris",
+      "location": "Fransa",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.adidas10kparis.fr/en/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
       "date": "2027-05-27",
       "name": "Mountain Ultra – Trail by UTMB",
       "location": "Güney Afrika",
@@ -2848,6 +2988,19 @@
       "link": "https://portal.triatlon.org.tr/tr/portal/list/",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "Stockholm Marathon",
+      "location": "İsveç",
+      "distances": [
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.stockholmmarathon.se/eng/",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-05-30",
@@ -3074,6 +3227,22 @@
       "notes": "*UTMBWS*"
     },
     {
+      "date": "2027-06-19",
+      "name": "Trakya Ultra",
+      "location": "Tekirdağ, Uçmakdere",
+      "distances": [
+        "10K",
+        "18K",
+        "37K",
+        "51K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://r2r.com.tr/etkinlik/trakya-ultra-maratonu-o535",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
       "date": "2027-06-23",
       "name": "Lavaredo Ultra Trail by UTMB",
       "location": "İtalya, Cortina",
@@ -3136,6 +3305,22 @@
     },
     {
       "date": "2027-06-26",
+      "name": "Amanos Ultra Trail",
+      "location": "Osmaniye",
+      "distances": [
+        "7K",
+        "16K",
+        "27K",
+        "50K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.amanosultratrail.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-06-26",
       "name": "Olympus Marathon",
       "location": "Yunanistan",
       "distances": [
@@ -3161,6 +3346,23 @@
       "link": "https://www.letour.fr/en",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-07-02",
+      "name": "Stubai Ultra Trail by UTMB",
+      "location": "Avusturya",
+      "distances": [
+        "14K",
+        "23K",
+        "31K",
+        "57K",
+        "100K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://stubai.utmb.world/",
+      "is_turkey": false,
+      "notes": "*UTMBWS*"
     },
     {
       "date": "2027-07-03",
@@ -3226,7 +3428,7 @@
       "type": "trail",
       "link": "https://valdaran.utmb.world/",
       "is_turkey": false,
-      "notes": "*UTMBWS*"
+      "notes": "*UTMBWSM*"
     },
     {
       "date": "2027-07-09",
@@ -3311,6 +3513,23 @@
     },
     {
       "date": "2027-07-22",
+      "name": "Grossglockner Ultra Trail",
+      "location": "Almanya",
+      "distances": [
+        "16K",
+        "35K",
+        "57K",
+        "84K",
+        "110K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.ultratrail.at/en",
+      "is_turkey": false,
+      "notes": "RR"
+    },
+    {
+      "date": "2027-07-22",
       "name": "Gletscher Trail Run",
       "location": "Avusturya, Gurgl",
       "distances": [
@@ -3345,6 +3564,24 @@
       "link": "https://bucovina.utmb.world/",
       "is_turkey": false,
       "notes": "*UTMBWS*"
+    },
+    {
+      "date": "2027-07-30",
+      "name": "Salomon Golden Trail Series – Pitz Alpine Glacier Trail",
+      "location": "Avusturya, Tyrol",
+      "distances": [
+        "15K",
+        "30K",
+        "45K",
+        "60K",
+        "90K",
+        "105K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.pitztal.com/en/salomon-pitz-alpine-glacier-trail.html",
+      "is_turkey": false,
+      "notes": "♥"
     },
     {
       "date": "2027-08-05",
@@ -3407,6 +3644,19 @@
       "link": "https://www.sierre-zinal.com/en/homepage.html",
       "is_turkey": false,
       "notes": "♥"
+    },
+    {
+      "date": "2027-08-21",
+      "name": "Stockholm Half Marathon",
+      "location": "İsveç",
+      "distances": [
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://stockholmhalfmarathon.se/",
+      "is_turkey": false,
+      "notes": "SuperHalfs EUROPA"
     },
     {
       "date": "2027-08-22",
@@ -3603,6 +3853,23 @@
       "notes": ""
     },
     {
+      "date": "2027-09-09",
+      "name": "Wild Strubel by UTMB",
+      "location": "İsviçre",
+      "distances": [
+        "10K",
+        "25K",
+        "55K",
+        "70K",
+        "110K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://wildstrubel.utmb.world/",
+      "is_turkey": false,
+      "notes": "*UTMBWSM*"
+    },
+    {
       "date": "2027-09-10",
       "name": "Kaçkar by UTMB",
       "location": "Rize",
@@ -3617,6 +3884,40 @@
       "link": "https://kackar.utmb.world/",
       "is_turkey": true,
       "notes": "🇹🇷 ITRA UTMB INDEX  *UTMBWS* √"
+    },
+    {
+      "date": "2027-09-17",
+      "name": "Julian Alps Trail Run by UTMB",
+      "location": "Slovenya",
+      "distances": [
+        "10K",
+        "15K",
+        "25K",
+        "50K",
+        "80K",
+        "120K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://julianalps.utmb.world/",
+      "is_turkey": false,
+      "notes": "*UTMBWS*"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "Le E’tape Türkiye",
+      "location": "İstanbul",
+      "distances": [
+        "20K",
+        "31K",
+        "50K",
+        "101K"
+      ],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://turkiye.letapeseries.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-09-19",
@@ -14167,6 +14468,24 @@
       "link": "https://vietnamtrailseries.com/mountain-marathon/",
       "is_turkey": false,
       "notes": "*WTM*"
+    },
+    {
+      "date": "2026-09-18",
+      "name": "Julian Alps Trail Run by UTMB",
+      "location": "Slovenya",
+      "distances": [
+        "10K",
+        "15K",
+        "25K",
+        "50K",
+        "80K",
+        "120K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://julianalps.utmb.world/",
+      "is_turkey": false,
+      "notes": "*UTMBWS*"
     },
     {
       "date": "2026-09-18",
