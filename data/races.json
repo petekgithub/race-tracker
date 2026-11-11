@@ -1,225 +1,7 @@
 {
-  "updated": "2026-11-07T13:37:18.549694",
-  "count": 1118,
+  "updated": "2026-11-11T14:47:31.129687",
+  "count": 1119,
   "races": [
-    {
-      "date": "2026-11-05",
-      "name": "Grampians Peak Trail – GPT100",
-      "location": "Avustralya",
-      "distances": [
-        "50K",
-        "100M",
-        "Stage",
-        "Relay"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://www.gpt100.com.au/",
-      "is_turkey": false,
-      "notes": "*WTM*"
-    },
-    {
-      "date": "2026-11-06",
-      "name": "Ultra-Trail Shudao by UTMB",
-      "location": "Çin",
-      "distances": [
-        "20K",
-        "50K",
-        "70K",
-        "100K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://shudao.utmb.world/",
-      "is_turkey": false,
-      "notes": "*UTMBWS*"
-    },
-    {
-      "date": "2026-11-07",
-      "name": "Istanbul 5 days -Kapalıçarşı",
-      "location": "İstanbul, Balat, Kapalıçarşı",
-      "distances": [
-        "2 gün 2 etap",
-        "Sürat"
-      ],
-      "status": "confirmed",
-      "type": "orienteering",
-      "link": "https://www.ist5days.com/",
-      "is_turkey": true,
-      "notes": "🇹🇷 √"
-    },
-    {
-      "date": "2026-11-07",
-      "name": "Varda Ultra Traill",
-      "location": "Adana",
-      "distances": [
-        "14K",
-        "27K",
-        "59K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://www.vardaultratrail.com/",
-      "is_turkey": true,
-      "notes": "🇹🇷 ITRA"
-    },
-    {
-      "date": "2026-11-07",
-      "name": "Köyümdeki Çıntar Şenliği",
-      "location": "Muğla, Ula",
-      "distances": [],
-      "status": "confirmed",
-      "type": "orienteering",
-      "link": "https://gotix.com.tr/activities/38",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈)"
-    },
-    {
-      "date": "2026-11-07",
-      "name": "Marato dels Dements",
-      "location": "İspanya",
-      "distances": [
-        "22.5K",
-        "42.5K"
-      ],
-      "status": "confirmed",
-      "type": "skyrace",
-      "link": "https://maratodelsdements.com/",
-      "is_turkey": false,
-      "notes": "SKYRACE WS 🔴"
-    },
-    {
-      "date": "2026-11-08",
-      "name": "Ata’dan Ana’ya Saygı Koşusu",
-      "location": "İzmir, Karşıyaka",
-      "distances": [
-        "4K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://atadananayasaygikosusu.com/",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-11-08",
-      "name": "İzmir Atatürk Dağ Koşusu",
-      "location": "İzmir, Kemalpaşa",
-      "distances": [
-        "6K",
-        "12K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://izmirkemalpasaekinoks.com/",
-      "is_turkey": true,
-      "notes": "🇹🇷  √"
-    },
-    {
-      "date": "2026-11-08",
-      "name": "Cappadocia Marathon",
-      "location": "Nevşehir, Göreme",
-      "distances": [
-        "10K",
-        "21K",
-        "42K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://wildmarathon.com/cappadocia-marathon/",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈) ITRA"
-    },
-    {
-      "date": "2026-11-08",
-      "name": "Bodrun Ultra Maratonu",
-      "location": "Muğla, Bodrum",
-      "distances": [
-        "5K",
-        "10K",
-        "22K",
-        "34K",
-        "60K",
-        "Sevgililer Koşusu 5K",
-        "Çocuk Koşusu"
-      ],
-      "status": "postponed",
-      "type": "trail",
-      "link": "https://www.bodrun.org/",
-      "is_turkey": true,
-      "notes": "🇹🇷RR2016ERTELENDİ!"
-    },
-    {
-      "date": "2026-11-08",
-      "name": "Fethiye Likya’rı Maratonu ve Atatürk Koşusu",
-      "location": "Muğla, Fethiye",
-      "distances": [
-        "10K",
-        "21K",
-        "Gençler",
-        "Yıldızlar",
-        "Minikler"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://sporfest.com.tr/yarislar/likyari-maratonu-2026",
-      "is_turkey": true,
-      "notes": "🇹🇷 Ücretsiz"
-    },
-    {
-      "date": "2026-11-08",
-      "name": "UCI Gran Fondo Antalya",
-      "location": "Antalya",
-      "distances": [
-        "20K",
-        "73K",
-        "105K"
-      ],
-      "status": "confirmed",
-      "type": "cycling",
-      "link": "https://ucigfantalya.com/",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-11-08",
-      "name": "Athens Marathon",
-      "location": "Yunanistan",
-      "distances": [
-        "5K",
-        "10K",
-        "42K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.athensauthenticmarathon.gr/en",
-      "is_turkey": false,
-      "notes": ""
-    },
-    {
-      "date": "2026-11-08",
-      "name": "Fukuoka Marathon",
-      "location": "Japonya",
-      "distances": [
-        "42K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.f-marathon.jp/",
-      "is_turkey": false,
-      "notes": ""
-    },
-    {
-      "date": "2026-11-10",
-      "name": "Atatürk’ü Anma Kros Koşusu",
-      "location": "Ankara, Atatürk Çocukları Doğal Yaşam Parkı",
-      "distances": [],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.taf.org.tr/",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
     {
       "date": "2026-11-13",
       "name": "Trans Lantau by UTMB",
@@ -915,14 +697,14 @@
     },
     {
       "date": "2026-12-20",
-      "name": "Dust Night Run – Kapalıçarşı",
+      "name": "Dust Night Run II – Kapalıçarşı",
       "location": "İstanbul",
       "distances": [
         "5K"
       ],
       "status": "confirmed",
       "type": "road",
-      "link": "https://runawayzone.com/tr/etkinlik-detay/34-dust-night-run-kapalicarsi",
+      "link": "https://runawayzone.com/etkinlik-detay/92-dust-night-run-ii?list=%2Fetkinlikler&listState=f7c9a8d3860cdc0f43c8ac2f619f5419",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -1261,7 +1043,7 @@
       ],
       "status": "confirmed",
       "type": "road",
-      "link": "https://runawayzone.com/tr/etkinlik-detay/87-winter-run-Istanbul-v",
+      "link": "https://runawayzone.com/etkinlik-detay/87-winter-run-istanbul-v?list=%2Fetkinlikler&listState=f7c9a8d3860cdc0f43c8ac2f619f5419",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -2948,6 +2730,19 @@
     },
     {
       "date": "2027-05-28",
+      "name": "Trans Balkan Race",
+      "location": "İtalya – Karadağ",
+      "distances": [
+        "1400K"
+      ],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://www.transbalkanrace.com/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-05-28",
       "name": "Maxi Race",
       "location": "Fransa, Annecy",
       "distances": [
@@ -3488,7 +3283,8 @@
         "16K",
         "30K",
         "42K",
-        "70K"
+        "70K",
+        "100K"
       ],
       "status": "confirmed",
       "type": "trail",
@@ -16208,6 +16004,224 @@
       "link": "https://www.nyrr.org/tcsnycmarathon",
       "is_turkey": false,
       "notes": "Abbott World Marathon Majors"
+    },
+    {
+      "date": "2026-11-05",
+      "name": "Grampians Peak Trail – GPT100",
+      "location": "Avustralya",
+      "distances": [
+        "50K",
+        "100M",
+        "Stage",
+        "Relay"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.gpt100.com.au/",
+      "is_turkey": false,
+      "notes": "*WTM*"
+    },
+    {
+      "date": "2026-11-06",
+      "name": "Ultra-Trail Shudao by UTMB",
+      "location": "Çin",
+      "distances": [
+        "20K",
+        "50K",
+        "70K",
+        "100K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://shudao.utmb.world/",
+      "is_turkey": false,
+      "notes": "*UTMBWS*"
+    },
+    {
+      "date": "2026-11-07",
+      "name": "Istanbul 5 days -Kapalıçarşı",
+      "location": "İstanbul, Balat, Kapalıçarşı",
+      "distances": [
+        "2 gün 2 etap",
+        "Sürat"
+      ],
+      "status": "confirmed",
+      "type": "orienteering",
+      "link": "https://www.ist5days.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷 √"
+    },
+    {
+      "date": "2026-11-07",
+      "name": "Varda Ultra Traill",
+      "location": "Adana",
+      "distances": [
+        "14K",
+        "27K",
+        "59K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.vardaultratrail.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷 ITRA"
+    },
+    {
+      "date": "2026-11-07",
+      "name": "Köyümdeki Çıntar Şenliği",
+      "location": "Muğla, Ula",
+      "distances": [],
+      "status": "confirmed",
+      "type": "orienteering",
+      "link": "https://gotix.com.tr/activities/38",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2026-11-07",
+      "name": "Marato dels Dements",
+      "location": "İspanya",
+      "distances": [
+        "22.5K",
+        "42.5K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://maratodelsdements.com/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS 🔴"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "Ata’dan Ana’ya Saygı Koşusu",
+      "location": "İzmir, Karşıyaka",
+      "distances": [
+        "4K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://atadananayasaygikosusu.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "İzmir Atatürk Dağ Koşusu",
+      "location": "İzmir, Kemalpaşa",
+      "distances": [
+        "6K",
+        "12K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://izmirkemalpasaekinoks.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷  √"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "Cappadocia Marathon",
+      "location": "Nevşehir, Göreme",
+      "distances": [
+        "10K",
+        "21K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://wildmarathon.com/cappadocia-marathon/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈) ITRA"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "Bodrun Ultra Maratonu",
+      "location": "Muğla, Bodrum",
+      "distances": [
+        "5K",
+        "10K",
+        "22K",
+        "34K",
+        "60K",
+        "Sevgililer Koşusu 5K",
+        "Çocuk Koşusu"
+      ],
+      "status": "postponed",
+      "type": "trail",
+      "link": "https://www.bodrun.org/",
+      "is_turkey": true,
+      "notes": "🇹🇷RR2016ERTELENDİ!"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "Fethiye Likya’rı Maratonu ve Atatürk Koşusu",
+      "location": "Muğla, Fethiye",
+      "distances": [
+        "10K",
+        "21K",
+        "Gençler",
+        "Yıldızlar",
+        "Minikler"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://sporfest.com.tr/yarislar/likyari-maratonu-2026",
+      "is_turkey": true,
+      "notes": "🇹🇷 Ücretsiz"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "UCI Gran Fondo Antalya",
+      "location": "Antalya",
+      "distances": [
+        "20K",
+        "73K",
+        "105K"
+      ],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://ucigfantalya.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "Athens Marathon",
+      "location": "Yunanistan",
+      "distances": [
+        "5K",
+        "10K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.athensauthenticmarathon.gr/en",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2026-11-08",
+      "name": "Fukuoka Marathon",
+      "location": "Japonya",
+      "distances": [
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.f-marathon.jp/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2026-11-10",
+      "name": "Atatürk’ü Anma Kros Koşusu",
+      "location": "Ankara, Atatürk Çocukları Doğal Yaşam Parkı",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://taf.org.tr/10-kasim-ataturk-u-anma-kosusu-statusu/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     }
   ]
 }
