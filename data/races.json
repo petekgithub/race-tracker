@@ -1,229 +1,7 @@
 {
-  "updated": "2026-11-14T13:49:46.547412",
-  "count": 1119,
+  "updated": "2026-11-18T16:01:34.431515",
+  "count": 1141,
   "races": [
-    {
-      "date": "2026-11-13",
-      "name": "Trans Lantau by UTMB",
-      "location": "Hong Kong",
-      "distances": [
-        "15K",
-        "27K",
-        "50K",
-        "100K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://translantau.utmb.world/",
-      "is_turkey": false,
-      "notes": "*UTMBWS*"
-    },
-    {
-      "date": "2026-11-13",
-      "name": "Pasific Trails by UTMB",
-      "location": "ABD, California",
-      "distances": [
-        "25K",
-        "50K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://pacifictrails.utmb.world/",
-      "is_turkey": false,
-      "notes": "*UTMBWS*"
-    },
-    {
-      "date": "2026-11-14",
-      "name": "TOŞ 1. Kademe Yarışları",
-      "location": "Tokat",
-      "distances": [
-        "Uzun mesafe",
-        "Orta mesafe",
-        "Sürat"
-      ],
-      "status": "confirmed",
-      "type": "orienteering",
-      "link": "https://www.oryantiring.org.tr/",
-      "is_turkey": true,
-      "notes": "🇹🇷 √"
-    },
-    {
-      "date": "2026-11-14",
-      "name": "Latmos Ultra",
-      "location": "Muğla, Bafa",
-      "distances": [
-        "8K",
-        "17K",
-        "26K",
-        "45K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://gotix.com.tr/activities/28",
-      "is_turkey": true,
-      "notes": "🇹🇷 UTMB INDEXRR2019VLOG2019"
-    },
-    {
-      "date": "2026-11-14",
-      "name": "Sagalassos Sky Ultra",
-      "location": "Isparta, Burdur, Ağlasun",
-      "distances": [
-        "2K",
-        "5K",
-        "17K",
-        "26K",
-        "42K (YENİ PARKUR)"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://www.sagalassosultra.com/",
-      "is_turkey": true,
-      "notes": "🇹🇷 ITRA UTMB INDEXYENİ TARİH!"
-    },
-    {
-      "date": "2026-11-14",
-      "name": "Antalya Canyon Ultra",
-      "location": "Antalya",
-      "distances": [
-        "7K",
-        "13K",
-        "22K",
-        "35K",
-        "45K",
-        "70K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://www.antalyacanyontrail.com/tr/",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈) ITRA UTMB INDEX"
-    },
-    {
-      "date": "2026-11-14",
-      "name": "Bölgesel Triatlon Lig Türkiye Finali",
-      "location": "Antalya, Kemer",
-      "distances": [],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Ömer Besim Kros Koşusu",
-      "location": "İstanbul",
-      "distances": [
-        "1500m",
-        "4500m",
-        "6000m",
-        "7500m"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://taf.org.tr/10-omer-besim-kosalay-kros-musabakasi-ve-kros-turkiye-sampiyonasi-statusu/",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Fall in Run Forest",
-      "location": "İstanbul, Ayvat Bendi",
-      "distances": [
-        "11K TBC"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://runawayzone.com/tr/etkinlikler",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈)"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Oyak 65. Yıl Ankara Koşusu",
-      "location": "Ankara, Anıt Park",
-      "distances": [
-        "5K",
-        "10K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://oyak65yilkosusu.com/",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈)"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Soli 10K",
-      "location": "Mersin, Mezitli",
-      "distances": [
-        "10K",
-        "Şirketler",
-        "Çocuk Koşusu"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://apphurra.com/etkinlik/soli-10k",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Çaycuma Yol Koşusu",
-      "location": "Zonguldak",
-      "distances": [
-        "3K",
-        "10K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://caycumayolkosusu.com.tr/tr",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Antalya Zaman Koşusu",
-      "location": "Antalya, Konyaaltı Plajı",
-      "distances": [
-        "1H",
-        "2H",
-        "4H",
-        "6H"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.izmirultra.com/tr/antalya/",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈)İPTAL!"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Silifke Büyük Oryantiring Etkinliği",
-      "location": "Mersin",
-      "distances": [],
-      "status": "confirmed",
-      "type": "orienteering",
-      "link": "https://www.instagram.com/p/DVoCRc8ADP3/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-11-20",
-      "name": "Manisa Ultra Maraton",
-      "location": "Manisa, Kula ve Salihli",
-      "distances": [
-        "10K",
-        "35K",
-        "55K Kula; 7K",
-        "18K Salihli"
-      ],
-      "status": "postponed",
-      "type": "trail",
-      "link": "https://manisaultramaratonu.org/",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈) ITRAERTELENDİ!"
-    },
     {
       "date": "2026-11-20",
       "name": "RMB Ultra Trail Cape Town",
@@ -351,6 +129,17 @@
     },
     {
       "date": "2026-11-22",
+      "name": "Beylikdüzü Kriteryum Yol Yarışı",
+      "location": "İstanbul, Beylikdüzü",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://www.beylikduzu.istanbul/duyurular/beylikduzu-kriteryum-yol-yarisi-1063",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2026-11-22",
       "name": "KeşifRun Nilüfer",
       "location": "Bursa, Nilüfer",
       "distances": [
@@ -438,6 +227,20 @@
       "link": "https://www.idaultra.com/tr",
       "is_turkey": true,
       "notes": "🇹🇷 ITRA UTMB INDEXYENİ TARİH!RR2021RR2018VLOG"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "Büyükçekmece Sahil Efor Kupası Run Fest",
+      "location": "İstanbul, Büyükçekmece",
+      "distances": [
+        "5K",
+        "10K (2 Tur)"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://runfestistanbul.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2026-11-29",
@@ -659,7 +462,7 @@
       "location": "Aydın",
       "distances": [
         "Klasik",
-        "Sürat",
+        "Orta Mesafe",
         "Sürat"
       ],
       "status": "confirmed",
@@ -705,6 +508,19 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://runawayzone.com/etkinlik-detay/92-dust-night-run-ii?list=%2Fetkinlikler&listState=f7c9a8d3860cdc0f43c8ac2f619f5419",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Şehit Asteğmen Kubilay Yol Koşusu",
+      "location": "İzmir, Menemen",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.maratonizmir.org/#",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -929,7 +745,21 @@
       "type": "orienteering",
       "link": "https://www.mco2027.tr/",
       "is_turkey": true,
-      "notes": "🇹🇷"
+      "notes": "🇹🇷 √"
+    },
+    {
+      "date": "2027-01-23",
+      "name": "TOŞ 3. Kademe Yarışları",
+      "location": "Muğla",
+      "distances": [
+        "Orta Mesafe",
+        "Sürat"
+      ],
+      "status": "confirmed",
+      "type": "orienteering",
+      "link": "https://www.oryantiring.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 √"
     },
     {
       "date": "2027-01-22",
@@ -1060,6 +890,25 @@
       "link": "https://www.kilimanjaromarathon.com/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-02-13",
+      "name": "Bodrun Ultra Maratonu",
+      "location": "Muğla, Bodrum",
+      "distances": [
+        "5K",
+        "10K",
+        "22K",
+        "34K",
+        "60K",
+        "Sevgililer Koşusu 5K",
+        "Çocuk Koşusu"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.bodrun.org/",
+      "is_turkey": true,
+      "notes": "🇹🇷RR2016"
     },
     {
       "date": "2027-02-13",
@@ -1225,6 +1074,24 @@
     },
     {
       "date": "2027-02-28",
+      "name": "Didim Koşu Festivali",
+      "location": "Aydın, Didim",
+      "distances": [
+        "5K",
+        "10K",
+        "21K",
+        "42K",
+        "Çocuk Koşusu (yol)",
+        "22K (patika)"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.didimkosufestivali.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2027-02-28",
       "name": "Roma Ostia Half Marathon",
       "location": "İtalya, Roma",
       "distances": [
@@ -1335,6 +1202,20 @@
     },
     {
       "date": "2027-03-07",
+      "name": "Athens Half Marathon",
+      "location": "Yunanistan, Atina",
+      "distances": [
+        "5K",
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.athinahalfmarathon.gr/en",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-03-07",
       "name": "Termal Bologna Marathon",
       "location": "İtalya, Bologna",
       "distances": [
@@ -1375,6 +1256,19 @@
       "link": "https://www.chiosrunning.gr/womens-run/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-03-14",
+      "name": "Nobel Tıp Bayramı Koşusu",
+      "location": "İstanbul, Maltepe",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://runawayzone.com/etkinlik-detay/96-run-for-longevity-nobel-tip-bayrami-kosusu?list=%2Fetkinlikler&listState=9852d5fb624f65142f9872672502e653",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-03-14",
@@ -1720,6 +1614,19 @@
     },
     {
       "date": "2027-04-04",
+      "name": "Anadolu Ajansı 1920 Koşusu",
+      "location": "Ankara, Çankaya",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://1920kosusu.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-04-04",
       "name": "Runtalya",
       "location": "Antalya",
       "distances": [
@@ -1875,6 +1782,20 @@
     },
     {
       "date": "2027-04-10",
+      "name": "Köyümdeki Koşu",
+      "location": "Muğla, Ula",
+      "distances": [
+        "6K",
+        "15K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://gotix.com.tr/#/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-04-10",
       "name": "Manavgat Backyard Ultra",
       "location": "Antalya, Manavgat, Titreyengöl",
       "distances": [],
@@ -1896,7 +1817,7 @@
       "type": "orienteering",
       "link": "https://www.oryantiring.org.tr/",
       "is_turkey": true,
-      "notes": "🇹🇷"
+      "notes": "🇹🇷 √"
     },
     {
       "date": "2027-04-12",
@@ -2253,6 +2174,21 @@
     },
     {
       "date": "2027-04-25",
+      "name": "Poseidon Athens Half Marathon",
+      "location": "Yunanistan, Atina",
+      "distances": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://poseidon-athenshalfmarathon.com/en/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-04-25",
       "name": "Hamburg Marathon",
       "location": "Almanya",
       "distances": [
@@ -2298,6 +2234,19 @@
       "notes": "*UTMBWS*"
     },
     {
+      "date": null,
+      "name": "Night Challenge",
+      "location": "İzmir, Kemeraltı",
+      "distances": [
+        "5K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.limitsensin.org/#parkurlar",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
       "date": "2027-05-01",
       "name": "SkyRace des Matheysins",
       "location": "Fransa",
@@ -2315,18 +2264,48 @@
     },
     {
       "date": "2027-05-02",
+      "name": "Aydos Ultra Trail Run",
+      "location": "İstanbul, Kartal",
+      "distances": [
+        "5K",
+        "10K",
+        "20K",
+        "43K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.aydosultra.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-02",
       "name": "Troya Maratonu",
       "location": "Çanakkale",
       "distances": [
         "6K",
         "10K",
         "21K",
-        "42K (YENİ)",
+        "42K",
         "Minik Kahramanlar Koşusu"
       ],
       "status": "confirmed",
       "type": "road",
       "link": "https://troyamaratonu.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "Fast5 Bebek",
+      "location": "İstanbul",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://runawayzone.com/etkinlik-detay/97-fast5-bebek-10k-2027?list=%2Fetkinlikler&listState=9852d5fb624f65142f9872672502e653",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -2474,6 +2453,23 @@
     },
     {
       "date": "2027-05-08",
+      "name": "X-Waters Antalya",
+      "location": "Antalya",
+      "distances": [
+        "500m",
+        "1M",
+        "5000m",
+        "Kids 50m",
+        "200m"
+      ],
+      "status": "confirmed",
+      "type": "swimming",
+      "link": "https://www.sedoxy.com/yarislar/x-waters-antalya",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-08",
       "name": "Corfu Mountain Trail",
       "location": "Yunanistan, Korfu Adası",
       "distances": [
@@ -2509,6 +2505,19 @@
       "link": "https://www.wingsforlifeworldrun.com/en/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-05-09",
+      "name": "Anneler Günü Koşusu",
+      "location": "İstanbul, Caddebostan",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://kosu.taf.org.tr/index.php",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-05-09",
@@ -2653,13 +2662,12 @@
     {
       "date": "2027-05-22",
       "name": "Run Caretta Run",
-      "location": "Muğla",
+      "location": "Muğla, Dalyan",
       "distances": [
         "5K",
         "10K",
-        "21K",
-        "30K",
-        "50K"
+        "24K",
+        "34K"
       ],
       "status": "confirmed",
       "type": "trail",
@@ -2798,6 +2806,24 @@
       "notes": ""
     },
     {
+      "date": "2027-05-29",
+      "name": "Edinburgh Marathon Festival",
+      "location": "İskoçya",
+      "distances": [
+        "5K",
+        "10K",
+        "21K",
+        "42K",
+        "Relay",
+        "Çocuk Koşusu"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.edinburghmarathon.com/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
       "date": "2027-05-30",
       "name": "Karageçit Trail",
       "location": "Mersin, Kadıncık Barajı",
@@ -2812,6 +2838,19 @@
       "link": "https://karagecittrail.com/",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": null,
+      "name": "Spil Trail Race",
+      "location": "Manisa",
+      "distances": [
+        "TBC"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.limitsensin.org/#parkurlar",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-06-04",
@@ -2894,6 +2933,20 @@
       "link": "https://www.zegama-aizkorri.com/en/",
       "is_turkey": false,
       "notes": "♥"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "Le E’tape Marmaris",
+      "location": "Muğla, Marmaris",
+      "distances": [
+        "66K",
+        "97K"
+      ],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://hadikaydol.com/event/letape-marmaris-by-tour-de-france-2027",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-06-10",
@@ -3701,6 +3754,22 @@
     },
     {
       "date": "2027-09-19",
+      "name": "Ayvalık Yarı Maratonu",
+      "location": "Balıkesir, Ayvalık",
+      "distances": [
+        "5K",
+        "10K",
+        "21K",
+        "Çocuk Koşusu"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.sedoxy.com/yarislar/ayvalik-yari-maratonu",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-09-19",
       "name": "Le E’tape Türkiye",
       "location": "İstanbul",
       "distances": [
@@ -4005,6 +4074,35 @@
       "link": "https://www.nyrr.org/tcsnycmarathon",
       "is_turkey": false,
       "notes": "Abbott World Marathon Majors"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "Latmos Ultra Maratonu",
+      "location": "Muğla, Bafa",
+      "distances": [
+        "8K",
+        "17K",
+        "26K",
+        "45K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.latmosultra.org/",
+      "is_turkey": true,
+      "notes": "🇹🇷 UTMB INDEXRR2019VLOG2019"
+    },
+    {
+      "date": "2027-12-23",
+      "name": "Şehit Asteğmen Kubilay Yol Koşusu",
+      "location": "İzmir, Menemen",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.maratonizmir.org/#",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-11-26",
@@ -16222,6 +16320,228 @@
       "link": "https://taf.org.tr/10-kasim-ataturk-u-anma-kosusu-statusu/",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-11-13",
+      "name": "Trans Lantau by UTMB",
+      "location": "Hong Kong",
+      "distances": [
+        "15K",
+        "27K",
+        "50K",
+        "100K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://translantau.utmb.world/",
+      "is_turkey": false,
+      "notes": "*UTMBWS*"
+    },
+    {
+      "date": "2026-11-13",
+      "name": "Pasific Trails by UTMB",
+      "location": "ABD, California",
+      "distances": [
+        "25K",
+        "50K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://pacifictrails.utmb.world/",
+      "is_turkey": false,
+      "notes": "*UTMBWS*"
+    },
+    {
+      "date": "2026-11-14",
+      "name": "TOŞ 1. Kademe Yarışları",
+      "location": "Tokat",
+      "distances": [
+        "Uzun mesafe",
+        "Orta mesafe",
+        "Sürat"
+      ],
+      "status": "confirmed",
+      "type": "orienteering",
+      "link": "https://www.oryantiring.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 √"
+    },
+    {
+      "date": "2026-11-14",
+      "name": "Latmos Ultra",
+      "location": "Muğla, Bafa",
+      "distances": [
+        "8K",
+        "17K",
+        "26K",
+        "45K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://gotix.com.tr/activities/28",
+      "is_turkey": true,
+      "notes": "🇹🇷 UTMB INDEXRR2019VLOG2019"
+    },
+    {
+      "date": "2026-11-14",
+      "name": "Sagalassos Sky Ultra",
+      "location": "Isparta, Burdur, Ağlasun",
+      "distances": [
+        "2K",
+        "5K",
+        "17K",
+        "26K",
+        "42K (YENİ PARKUR)"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.sagalassosultra.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷 ITRA UTMB INDEXYENİ TARİH!"
+    },
+    {
+      "date": "2026-11-14",
+      "name": "Antalya Canyon Ultra",
+      "location": "Antalya",
+      "distances": [
+        "7K",
+        "13K",
+        "22K",
+        "35K",
+        "45K",
+        "70K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.antalyacanyontrail.com/tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈) ITRA UTMB INDEX"
+    },
+    {
+      "date": "2026-11-14",
+      "name": "Bölgesel Triatlon Lig Türkiye Finali",
+      "location": "Antalya, Kemer",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Ömer Besim Kros Koşusu",
+      "location": "İstanbul",
+      "distances": [
+        "1500m",
+        "4500m",
+        "6000m",
+        "7500m"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://taf.org.tr/10-omer-besim-kosalay-kros-musabakasi-ve-kros-turkiye-sampiyonasi-statusu/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Fall in Run Forest",
+      "location": "İstanbul, Ayvat Bendi",
+      "distances": [
+        "11K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://runawayzone.com/tr/etkinlikler",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)İPTAL!"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Oyak 65. Yıl Ankara Koşusu",
+      "location": "Ankara, Anıt Park",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://oyak65yilkosusu.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Soli 10K",
+      "location": "Mersin, Mezitli",
+      "distances": [
+        "10K",
+        "Şirketler",
+        "Çocuk Koşusu"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://apphurra.com/etkinlik/soli-10k",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Çaycuma Yol Koşusu",
+      "location": "Zonguldak",
+      "distances": [
+        "3K",
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://caycumayolkosusu.com.tr/tr",
+      "is_turkey": true,
+      "notes": "🇹🇷İPTAL!"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Antalya Zaman Koşusu",
+      "location": "Antalya, Konyaaltı Plajı",
+      "distances": [
+        "1H",
+        "2H",
+        "4H",
+        "6H"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.izmirultra.com/tr/antalya/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)İPTAL!"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Silifke Büyük Oryantiring Etkinliği",
+      "location": "Mersin",
+      "distances": [],
+      "status": "confirmed",
+      "type": "orienteering",
+      "link": "https://www.instagram.com/p/DVoCRc8ADP3/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Manisa Ultra Maraton",
+      "location": "Manisa, Kula ve Salihli",
+      "distances": [
+        "10K",
+        "35K",
+        "55K Kula; 7K",
+        "18K Salihli"
+      ],
+      "status": "postponed",
+      "type": "trail",
+      "link": "https://manisaultramaratonu.org/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈) ITRAERTELENDİ!"
     }
   ]
 }
