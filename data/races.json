@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-18T16:01:34.431515",
-  "count": 1141,
+  "updated": "2026-11-21T14:58:03.590293",
+  "count": 1151,
   "races": [
     {
       "date": "2026-11-20",
@@ -125,7 +125,18 @@
       "type": "road",
       "link": "https://kosu.taf.org.tr/yarisma_detay.php?id=215",
       "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈)"
+      "notes": "🇹🇷 (YENİ 🎈)İPTAL!"
+    },
+    {
+      "date": "2026-11-22",
+      "name": "Öğretmenler Günü Bisiklet Turu",
+      "location": "İstanbul, Kadıköy",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://www.instagram.com/p/Df9tMgKC-q4/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "is_turkey": true,
+      "notes": "🇹🇷 Yarış değildir."
     },
     {
       "date": "2026-11-22",
@@ -148,6 +159,21 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://kosu.taf.org.tr/yarisma_detay.php?id=157",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2026-11-22",
+      "name": "Öğretmenler Günü Koşusu",
+      "location": "Eskişehir, Kanlıkavak Parkı",
+      "distances": [
+        "3K Halk Koşusu",
+        "10K",
+        "1K küçükler"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://forms.gle/UWwap6rcZSkKaT1j9",
       "is_turkey": true,
       "notes": "🇹🇷 (YENİ 🎈)"
     },
@@ -176,9 +202,9 @@
       ],
       "status": "confirmed",
       "type": "road",
-      "link": "https://gotix.com.tr/#/",
+      "link": "https://www.nazilli.bel.tr/",
       "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈)YENİ TARİH!"
+      "notes": "🇹🇷İPTAL!"
     },
     {
       "date": "2026-11-22",
@@ -227,6 +253,25 @@
       "link": "https://www.idaultra.com/tr",
       "is_turkey": true,
       "notes": "🇹🇷 ITRA UTMB INDEXYENİ TARİH!RR2021RR2018VLOG"
+    },
+    {
+      "date": "2026-11-28",
+      "name": "Sainte Lyon",
+      "location": "Fransa, Lyon",
+      "distances": [
+        "13K",
+        "24K",
+        "35K",
+        "45K",
+        "80K",
+        "160K",
+        "Relay"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.saintelyon.com/",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2026-11-29",
@@ -1696,6 +1741,19 @@
     },
     {
       "date": "2027-04-04",
+      "name": "Paris Marathon",
+      "location": "Fransa",
+      "distances": [
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.asicsmarathondeparis.com/en",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-04-04",
       "name": "Alexander the Great Marathon",
       "location": "Yunanistan, Selanik",
       "distances": [
@@ -1818,6 +1876,20 @@
       "link": "https://www.oryantiring.org.tr/",
       "is_turkey": true,
       "notes": "🇹🇷 √"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "Rotterdam Marathon",
+      "location": "Hollanda",
+      "distances": [
+        "10K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://nnmarathonrotterdam.nl/en/",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-04-12",
@@ -2115,6 +2187,20 @@
       "link": "https://www.miutmadeira.com/",
       "is_turkey": false,
       "notes": "*WTM* ♥"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "MarmaRun",
+      "location": "İstanbul, Küçüksu Çayırı",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://runawayzone.com/etkinlik-detay/98-9-uluslararasi-marmarun-yol-kosusu-2027?list=%2Fetkinlikler&listState=b029e8a0caa56e05c39416b43da4bb25",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-04-25",
@@ -2547,6 +2633,19 @@
       "status": "confirmed",
       "type": "trail",
       "link": "https://www.chiosrunning.gr/chios-hardstone-trail/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-05-09",
+      "name": "Copenhagen Marathon",
+      "location": "Danimarka",
+      "distances": [
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://copenhagenmarathon.dk/en/",
       "is_turkey": false,
       "notes": ""
     },
@@ -3163,7 +3262,7 @@
       ],
       "status": "confirmed",
       "type": "trail",
-      "link": "https://www.amanosultratrail.com/",
+      "link": "https://amanosultratrail.com/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -3524,7 +3623,7 @@
       "notes": "♥RR2015"
     },
     {
-      "date": "2027-08-24",
+      "date": "2027-08-22",
       "name": "UTMB PTL",
       "location": "Fransa",
       "distances": [
@@ -3576,20 +3675,7 @@
       "notes": ""
     },
     {
-      "date": "2027-08-26",
-      "name": "UTMB OCC",
-      "location": "İsviçre",
-      "distances": [
-        "60K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://montblanc.utmb.world/races/occ",
-      "is_turkey": false,
-      "notes": "*UTMBWS FINALS* √RR2019"
-    },
-    {
-      "date": "2027-08-27",
+      "date": "2027-08-25",
       "name": "UTMB CCC",
       "location": "Fransa",
       "distances": [
@@ -3602,7 +3688,7 @@
       "notes": "*UTMBWS FINALS*"
     },
     {
-      "date": "2027-08-27",
+      "date": "2027-08-25",
       "name": "UTMB",
       "location": "Fransa",
       "distances": [
@@ -3613,6 +3699,19 @@
       "link": "https://montblanc.utmb.world/races/utmb",
       "is_turkey": false,
       "notes": "*UTMBWS FINALS*RR2016"
+    },
+    {
+      "date": "2027-08-28",
+      "name": "UTMB OCC",
+      "location": "İsviçre",
+      "distances": [
+        "60K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://montblanc.utmb.world/races/occ",
+      "is_turkey": false,
+      "notes": "*UTMBWS FINALS* √RR2019"
     },
     {
       "date": "2027-08-29",
@@ -4063,6 +4162,22 @@
       "notes": ""
     },
     {
+      "date": "2027-10-30",
+      "name": "TCS Amsterdam Marathon",
+      "location": "Hollanda",
+      "distances": [
+        "7",
+        "5K",
+        "21K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.tcsamsterdammarathon.eu/",
+      "is_turkey": false,
+      "notes": "♥RR2015"
+    },
+    {
       "date": "2027-11-07",
       "name": "New York Marathon",
       "location": "ABD",
@@ -4074,6 +4189,21 @@
       "link": "https://www.nyrr.org/tcsnycmarathon",
       "is_turkey": false,
       "notes": "Abbott World Marathon Majors"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "Athens Marathon",
+      "location": "Yunanistan",
+      "distances": [
+        "5K",
+        "10K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.athensauthenticmarathon.gr/en",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-11-13",
@@ -4101,6 +4231,19 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://www.maratonizmir.org/#",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Büyük Atatürk Koşusu",
+      "location": "Ankara, Dikmen – Gar",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://kosu.taf.org.tr/yarisma_detay.php?id=104",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
