@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-25T17:41:20.509420",
-  "count": 854,
+  "updated": "2026-11-28T15:51:24.747565",
+  "count": 871,
   "races": [
     {
-      "date": "2026-11-27",
+      "date": "2027-11-27",
       "name": "Chiang Mai Thailand by UTMB",
       "location": "Tayland",
       "distances": [
@@ -1271,9 +1271,24 @@
       ],
       "status": "confirmed",
       "type": "road",
-      "link": "https://kosu.taf.org.tr/index.php",
+      "link": "https://www.hermesentry.com/r/47trabzon-yari-maratonu",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "Stra Milano",
+      "location": "İtalya, Milano",
+      "distances": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.stramilano.it/?lang=en",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-03-21",
@@ -1537,6 +1552,20 @@
     },
     {
       "date": "2027-04-04",
+      "name": "Milano Marathon",
+      "location": "İtalya",
+      "distances": [
+        "42K",
+        "Relay"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.milanomarathon.it/en/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-04-04",
       "name": "San Sebastian Half Marathon",
       "location": "İspanya",
       "distances": [
@@ -1675,11 +1704,55 @@
       "notes": "🇹🇷 √"
     },
     {
+      "date": "2027-04-10",
+      "name": "Ibiza Marathon",
+      "location": "İspanya",
+      "distances": [
+        "12K",
+        "22K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://ibizamarathon.es/en/home/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-04-11",
+      "name": "Zurich Marathon",
+      "location": "İsviçre",
+      "distances": [
+        "10K",
+        "21K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.zuerichmarathon.ch/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-04-11",
+      "name": "Lake Garda Marathon",
+      "location": "İtalya",
+      "distances": [
+        "21K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://lakegarda42.com/en/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
       "date": "2027-04-11",
       "name": "Rotterdam Marathon",
       "location": "Hollanda",
       "distances": [
-        "10K",
+        "1/4 marathon",
         "42K"
       ],
       "status": "confirmed",
@@ -1817,6 +1890,22 @@
     },
     {
       "date": "2027-04-18",
+      "name": "Rhodes Marathon",
+      "location": "Yunanistan, Rodos Adası",
+      "distances": [
+        "5K",
+        "10K",
+        "21K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://rhodesmarathon.gr/en/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-04-18",
       "name": "Vienna City Marathon",
       "location": "Avusturya",
       "distances": [
@@ -1833,6 +1922,19 @@
       "notes": "SuperHalfs EUROPA"
     },
     {
+      "date": "2027-04-18",
+      "name": "Manchester Marathon",
+      "location": "İngiltere",
+      "distances": [
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.manchestermarathon.co.uk/home/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
       "date": "2027-04-19",
       "name": "Boston Marathon",
       "location": "ABD",
@@ -1844,6 +1946,19 @@
       "link": "https://www.baa.org/races/boston-marathon",
       "is_turkey": false,
       "notes": "Abbott World Marathon Majors"
+    },
+    {
+      "date": "2027-04-22",
+      "name": "Ultra Balaton",
+      "location": "Macaristan",
+      "distances": [
+        "209K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://ultrabalaton.hu/nnultrabalaton/",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-04-22",
@@ -2085,6 +2200,19 @@
       "notes": ""
     },
     {
+      "date": "2027-04-25",
+      "name": "Big Sur Marathon",
+      "location": "ABD, Kalifornia",
+      "distances": [
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.bigsurmarathon.org/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
       "date": "2027-04-29",
       "name": "Amazean Jungle Thailand by UTMB",
       "location": "Tayland",
@@ -2128,6 +2256,21 @@
       "link": "https://www.limitsensin.org/#parkurlar",
       "is_turkey": true,
       "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Amorgos Trail Challenge",
+      "location": "Yunanistan, Amorgos Adası",
+      "distances": [
+        "7",
+        "5K",
+        "19K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.amorgostrailchallenge.gr/en/homepage/",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-05-01",
@@ -2234,6 +2377,37 @@
       "notes": ""
     },
     {
+      "date": "2027-05-02",
+      "name": "Cocodona 250",
+      "location": "Amerika, Arizona",
+      "distances": [
+        "40M",
+        "80M",
+        "100M",
+        "125M",
+        "250M"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://ultrasignup.com/register.aspx?did=115785",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-05-03",
+      "name": "Ueda Skyrace",
+      "location": "Japonya",
+      "distances": [
+        "3K",
+        "25K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.uedavertical.com/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS 🔴"
+    },
+    {
       "date": "2027-05-05",
       "name": "Innsbruck Alpine Trail",
       "location": "Avusturya",
@@ -2273,7 +2447,7 @@
     {
       "date": "2027-05-06",
       "name": "Skyrunning European Championships",
-      "location": "İspanya",
+      "location": "İspanya, Azpeitia",
       "distances": [
         "3",
         "5VK",
@@ -2375,6 +2549,22 @@
       "status": "confirmed",
       "type": "cycling",
       "link": "https://www.giroditalia.it/en/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-05-08",
+      "name": "Transvulcania",
+      "location": "İspanya, La Palma",
+      "distances": [
+        "7VK",
+        "28K",
+        "48K",
+        "73K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://transvulcania.com/en/",
       "is_turkey": false,
       "notes": ""
     },
@@ -2712,6 +2902,40 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://www.stockholmmarathon.se/eng/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-05-29",
+      "name": "Transylvania 100",
+      "location": "Romanya",
+      "distances": [
+        "20K",
+        "30K",
+        "50K",
+        "80K",
+        "100K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.transylvania100k.com/",
+      "is_turkey": false,
+      "notes": "♥"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "Paros Way Run Swim Aquathlon",
+      "location": "Yunanistan, Paros Adası",
+      "distances": [
+        "5K",
+        "21K Run",
+        "750m",
+        "1500m",
+        "3000m Swim"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://parosway.gr/",
       "is_turkey": false,
       "notes": ""
     },
@@ -3936,7 +4160,24 @@
       "notes": "🇹🇷 (YENİ 🎈)YENİ TARİH!"
     },
     {
-      "date": "2027-09-14",
+      "date": "2027-10-14",
+      "name": "Cappadocia Ultra Trail",
+      "location": "Nevşehir, Ürgüp",
+      "distances": [
+        "14K",
+        "38K",
+        "63K",
+        "119K",
+        "Relay"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://cappadociaultratrail.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷 ITRA UTMB INDEX ♥ √RR2025*RR2021RR2019ENVLOG"
+    },
+    {
+      "date": "2027-10-14",
       "name": "Baie du Mont-Saint-Michel by UTMB",
       "location": "Fransa",
       "distances": [
@@ -12474,6 +12715,20 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://zurichmaratonsansebastian.com/en/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2026-11-25",
+      "name": "ITRA Asia -Pacific Trail Running Championship",
+      "location": "Çin",
+      "distances": [
+        "40K",
+        "80K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.aptrc2026.com/en?tk=U2FsdGVkX1/LdqBfBlqHuH6I8Bl8mkcNNGgmWrRFH++3FNWA04EW0vEYhbV4PtJXD8mXK1JrrSLzDFwMR9Xswg==",
       "is_turkey": false,
       "notes": ""
     }
