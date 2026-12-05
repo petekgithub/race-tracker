@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T08:25:19.749765",
-  "count": 899,
+  "updated": "2026-12-05T15:57:54.459174",
+  "count": 920,
   "races": [
     {
       "date": "2027-11-27",
@@ -543,6 +543,17 @@
       "notes": "🇹🇷"
     },
     {
+      "date": "2027-01-30",
+      "name": "Aliman Pehlivan Türkiye Masterler Salon Şampiyonası",
+      "location": "Bursa",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://taf.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
       "date": "2027-01-31",
       "name": "Hermos Canyon Run",
       "location": "Manisa, Salihli",
@@ -879,6 +890,23 @@
       "notes": ""
     },
     {
+      "date": "2027-02-28",
+      "name": "Cuatro Refugios",
+      "location": "Arjantin",
+      "distances": [
+        "21K",
+        "31K",
+        "39K",
+        "41K",
+        "56K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.carrera4refugios.com.ar/inicio",
+      "is_turkey": false,
+      "notes": "SKYRACE WS 🔴"
+    },
+    {
       "date": "2027-03-05",
       "name": "Xtrail Kenting by UTMB",
       "location": "Çin",
@@ -893,6 +921,19 @@
       "link": "https://xtrail.utmb.world/",
       "is_turkey": false,
       "notes": "*UTMBWS*"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "Acantilados del Norte Skyrace",
+      "location": "İspanya",
+      "distances": [
+        "29K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://acantiladosdelnorte.com/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
     },
     {
       "date": "2027-03-06",
@@ -1004,6 +1045,21 @@
       "link": "https://www.chiosrunning.gr/womens-run/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-03-13",
+      "name": "Andes Mountain SkyRace",
+      "location": "Şili",
+      "distances": [
+        "10K",
+        "18K",
+        "36K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://merrellandesmountainskyrace.cl/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
     },
     {
       "date": "2027-03-14",
@@ -1292,6 +1348,17 @@
     },
     {
       "date": "2027-03-28",
+      "name": "Masterler Mesafeler Kupası",
+      "location": "Eskişehir",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://taf.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-03-28",
       "name": "Amanitis Trail",
       "location": "Yunanistan, Sakız Adası",
       "distances": [
@@ -1502,6 +1569,19 @@
       "notes": ""
     },
     {
+      "date": "2027-04-04",
+      "name": "Calamorro Skyrace",
+      "location": "İspanya",
+      "distances": [
+        "29K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://calamorro.com/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
+    },
+    {
       "date": "2027-04-07",
       "name": "Boostcamp Marmaris",
       "location": "Muğla, Marmaris",
@@ -1646,6 +1726,22 @@
       "link": "https://ibizamarathon.es/en/home/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-04-10",
+      "name": "Skyrace Trencacims Pauls",
+      "location": "İspanya",
+      "distances": [
+        "12K",
+        "23K",
+        "32K",
+        "53K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.trencacims.com/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
     },
     {
       "date": "2027-04-11",
@@ -2235,6 +2331,22 @@
     },
     {
       "date": "2027-05-02",
+      "name": "TAF Türkiye Dağ Koşusu ve Patika Şampiyonası 1. Etabı – Klasik Dağ Koşusu & Kısa Trail Yarışması",
+      "location": "Kocaeli, Aytepe",
+      "distances": [
+        "6VK",
+        "12K",
+        "35K",
+        "75K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://taf.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2027-05-02",
       "name": "Aydos Ultra Trail Run",
       "location": "İstanbul, Kartal",
       "distances": [
@@ -2737,6 +2849,19 @@
       "notes": "*UTMBWS*"
     },
     {
+      "date": "2027-05-15",
+      "name": "SkyRace Gorges du Tarn",
+      "location": "Fransa",
+      "distances": [
+        "25K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.lozeretrail.com/en-english/skyrace-gorges-du-tarn-en/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
+    },
+    {
       "date": "2027-05-16",
       "name": "Riga Marathon",
       "location": "Letonya",
@@ -3046,6 +3171,19 @@
       "status": "confirmed",
       "type": "trail",
       "link": "https://www.limitsensin.org/#parkurlar",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": null,
+      "name": "TAF Vertical Kilometer (VK) & Dağ Koşusu",
+      "location": "Şırnak",
+      "distances": [
+        "TBC"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://taf.org.tr/",
       "is_turkey": true,
       "notes": "🇹🇷 (YENİ 🎈)"
     },
@@ -3391,6 +3529,23 @@
       "notes": "🇹🇷"
     },
     {
+      "date": "2027-06-25",
+      "name": "Kaiserkrone Skyrace",
+      "location": "Avusturya",
+      "distances": [
+        "8K",
+        "21K",
+        "25K",
+        "30K",
+        "56K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://time2win.at/event/1129",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
+    },
+    {
       "date": "2027-06-26",
       "name": "Beyoğlu City Race",
       "location": "İstanbul, Beyoğlu",
@@ -3444,6 +3599,19 @@
       "link": "https://www.ironman.com/races/im-frankfurt",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": null,
+      "name": "TAF Klasik Dağ Koşusu & Orta Trail Yarışması",
+      "location": "Gümüşhane",
+      "distances": [
+        "TBC"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://taf.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-07-02",
@@ -3504,6 +3672,24 @@
       "link": "https://www.runtostars.com/events/",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-07-04",
+      "name": "Ultra Trail Cordillera Blanca",
+      "location": "Peru",
+      "distances": [
+        "6K",
+        "12K",
+        "23K",
+        "26K",
+        "50K",
+        "70K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://utcb.pe/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
     },
     {
       "date": "2027-07-10",
@@ -3677,6 +3863,17 @@
       "notes": "*UTMBWS*"
     },
     {
+      "date": "2027-07-24",
+      "name": "Masterler Türkiye Pist Şampiyonası",
+      "location": "TBC",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://taf.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
       "date": "2027-07-30",
       "name": "Salomon Golden Trail Series – Pitz Alpine Glacier Trail",
       "location": "Avusturya, Tyrol",
@@ -3693,6 +3890,33 @@
       "link": "https://www.pitztal.com/en/salomon-pitz-alpine-glacier-trail.html",
       "is_turkey": false,
       "notes": "♥"
+    },
+    {
+      "date": "2027-08-01",
+      "name": "Beast of Big Creek",
+      "location": "ABD",
+      "distances": [
+        "10K",
+        "24K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://beastofbigcreek.com/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS 🔴"
+    },
+    {
+      "date": null,
+      "name": "TAF Short Trail & Long Ultra Trail",
+      "location": "Kayseri",
+      "distances": [
+        "TBC"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://taf.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-08-05",
@@ -3772,6 +3996,22 @@
       "link": "https://persenk-ultra.com/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-08-20",
+      "name": "Matterhorn Ultraks Extreme",
+      "location": "İsviçre",
+      "distances": [
+        "5KVK",
+        "20K",
+        "26K. 32K",
+        "49K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.matterhorn-ultraks.ch/en/races/extreme",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
     },
     {
       "date": "2027-08-21",
@@ -4054,6 +4294,19 @@
       "notes": "🇹🇷 ITRA UTMB INDEX  *UTMBWS* √"
     },
     {
+      "date": "2027-09-11",
+      "name": "TAF Dağ Koşuları Türkiye Şampiyonası ve İl Karmaları Arası DağKoşuları Ligi Final Yarışması",
+      "location": "Şırnak",
+      "distances": [
+        "TBC"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://taf.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
       "date": "2027-09-17",
       "name": "Julian Alps Trail Run by UTMB",
       "location": "Slovenya",
@@ -4088,6 +4341,19 @@
       "link": "https://skylinescotland.utmb.world/",
       "is_turkey": false,
       "notes": "*UTMBWS*"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "Grigne Skymarathon",
+      "location": "İtalya",
+      "distances": [
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.skyrunnerworldseries.com/races/grigne-skymarathon/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
     },
     {
       "date": "2027-09-18",
@@ -4150,6 +4416,20 @@
       "link": "https://cphhalf.dk/en/",
       "is_turkey": false,
       "notes": "SuperHalfs"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "Pikes Peak Marathon",
+      "location": "ABD",
+      "distances": [
+        "21K",
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.pikespeakmarathon.org/",
+      "is_turkey": false,
+      "notes": "SKYRACE WS ⚪"
     },
     {
       "date": "2027-09-23",
@@ -4472,6 +4752,19 @@
       "link": "https://taf.org.tr/71-omer-besim-kosalay-kros-musabakasi-kros-turkiye-sampiyonasi/",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "Skymasters Final",
+      "location": "TBC",
+      "distances": [
+        "TBC"
+      ],
+      "status": "confirmed",
+      "type": "skyrace",
+      "link": "https://www.skyrunnerworldseries.com/races/",
+      "is_turkey": false,
+      "notes": "SKYRACE SKYMASTERS"
     },
     {
       "date": "2027-10-24",
