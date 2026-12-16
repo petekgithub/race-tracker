@@ -1,59 +1,14 @@
 {
-  "updated": "2026-12-12T22:47:03.096872",
-  "count": 961,
+  "updated": "2026-12-16T17:39:55.686528",
+  "count": 985,
   "races": [
-    {
-      "date": "2026-12-13",
-      "name": "Uluslararası Mersin Maratonu",
-      "location": "Mersin",
-      "distances": [
-        "10K",
-        "42K",
-        "Halk Koşusu 5K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.mbbspor.org/uluslar-arasi-mersin-maratonu",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-12-13",
-      "name": "Mt Fuji Marathon",
-      "location": "Japonya",
-      "distances": [
-        "42K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://mtfujimarathon.com/",
-      "is_turkey": false,
-      "notes": ""
-    },
-    {
-      "date": "2026-12-17",
-      "name": "Run & Recharge Camp",
-      "location": "Muğla, Datça",
-      "distances": [
-        "Ayhan Esen ile 4 gün etaplı koşu kampı",
-        "yoga",
-        "yürüyüş",
-        "yüzme",
-        "seminerler"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://www.instagram.com/runrechargecamp/",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
     {
       "date": "2026-12-18",
       "name": "TOŞ 2. Kademe Yarışları",
       "location": "Aydın",
       "distances": [
-        "Klasik",
         "Orta Mesafe",
+        "Klasik",
         "Sürat"
       ],
       "status": "confirmed",
@@ -532,6 +487,19 @@
       "notes": "🇹🇷 Festival süresince yürüyüş ve koşu organizasyonları yapılacaktır. DADADOSK’a sorunuz."
     },
     {
+      "date": "2027-02-05",
+      "name": "Ordulular Günü Koşusu – KoşuyORDU",
+      "location": "Ordu",
+      "distances": [
+        "52K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.instagram.com/share/ELyX--tRT",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
       "date": "2027-02-06",
       "name": "St Paul Ultra Trail",
       "location": "Antalya, Köprülü Kanyon",
@@ -559,7 +527,7 @@
       "type": "orienteering",
       "link": "https://ituodays.com/",
       "is_turkey": true,
-      "notes": "🇹🇷"
+      "notes": "🇹🇷 √"
     },
     {
       "date": "2027-02-07",
@@ -572,7 +540,7 @@
       "type": "road",
       "link": "https://runawayzone.com/etkinlik-detay/87-winter-run-istanbul-v?list=%2Fetkinlikler&listState=f7c9a8d3860cdc0f43c8ac2f619f5419",
       "is_turkey": true,
-      "notes": "🇹🇷"
+      "notes": "🇹🇷 √"
     },
     {
       "date": "2027-02-07",
@@ -587,6 +555,17 @@
       "link": "https://www.kilimanjaromarathon.com/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-02-13",
+      "name": "Grand Prix Antalya",
+      "location": "Antalya",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://www.uci.org/competition-details/2027/ROA/80528",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-02-13",
@@ -694,6 +673,17 @@
     },
     {
       "date": "2027-02-20",
+      "name": "Grand Prix Alanya",
+      "location": "Alanya",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/78c91de6-a1d1-4de2-84df-568659af8bd4",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-02-20",
       "name": "Sparta City Ultra",
       "location": "Yunanistan",
       "distances": [
@@ -768,6 +758,17 @@
       "link": "https://nifultra.com/",
       "is_turkey": true,
       "notes": "🇹🇷 ITRA UTMB INDEX √"
+    },
+    {
+      "date": "2027-02-27",
+      "name": "Grand Prix Pedalia",
+      "location": "Antalya",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/e382ca81-408f-4d91-b942-4bc3004c0979",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-02-28",
@@ -856,6 +857,17 @@
       "link": "https://www.carrera4refugios.com.ar/inicio",
       "is_turkey": false,
       "notes": "SKYRACE WS 🔴"
+    },
+    {
+      "date": "2027-03-04",
+      "name": "Tour of Antalya",
+      "location": "Antalya",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://www.tourofantalya.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-03-05",
@@ -1307,14 +1319,12 @@
     },
     {
       "date": "2027-03-27",
-      "name": "Adana Backyard Ultra",
-      "location": "Adana, Yaşar Kemal Koşu Parkuru",
-      "distances": [
-        "6.706K X katları"
-      ],
+      "name": "Grand Prix Apollon Temple",
+      "location": "Antalya",
+      "distances": [],
       "status": "confirmed",
-      "type": "trail",
-      "link": "https://www.adanabackyardultra.com/",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/65116301-6653-4912-b8c6-d708c1c7ece2",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -1415,15 +1425,13 @@
       "notes": "SuperHalfs"
     },
     {
-      "date": "2027-04-04",
-      "name": "Anadolu Ajansı 1920 Koşusu",
-      "location": "Ankara, Çankaya",
-      "distances": [
-        "10K"
-      ],
+      "date": "2027-04-03",
+      "name": "Grand Prix Syedra Ancient City",
+      "location": "Antalya",
+      "distances": [],
       "status": "confirmed",
-      "type": "road",
-      "link": "https://1920kosusu.com/",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/b1eada21-ab61-4aed-b898-9ae218612cbd",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -1444,6 +1452,19 @@
       "link": "https://tursetsports.com/races/runtalya",
       "is_turkey": true,
       "notes": "🇹🇷RR2015"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "Anadolu Ajansı 1920 Koşusu",
+      "location": "Ankara, Çankaya",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://1920kosusu.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-04-04",
@@ -1613,6 +1634,17 @@
     },
     {
       "date": "2027-04-08",
+      "name": "Tour of Mersin",
+      "location": "Mersin",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://mbbspor.org/tour-of-mersin",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-04-08",
       "name": "Desert Rats by UTMB",
       "location": "ABD, Colorado",
       "distances": [
@@ -1778,6 +1810,19 @@
     },
     {
       "date": "2027-04-11",
+      "name": "Bosphorun Quarter Marathon – Caddebostan",
+      "location": "İstanbul, Caddebostan",
+      "distances": [
+        "10.5K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://bosphorun.istanbul/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-04-11",
       "name": "Maraton İzmir ve Halk Koşusu",
       "location": "İzmir",
       "distances": [
@@ -1894,6 +1939,19 @@
       "link": "https://intersportmezopotamyatrail.com/",
       "is_turkey": true,
       "notes": "🇹🇷 ITRA UTMB INDEX"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "Adana Backyard Ultra",
+      "location": "Adana, Yaşar Kemal Koşu Parkuru",
+      "distances": [
+        "6.706K X katları"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.adanabackyardultra.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷YENİ TARİH!"
     },
     {
       "date": "2027-04-17",
@@ -2143,6 +2201,19 @@
       "link": null,
       "is_turkey": false,
       "notes": "♥"
+    },
+    {
+      "date": "2027-04-24",
+      "name": "Evia Ultra Trail (EVUT)",
+      "location": "Yunanistan, Kymi Adası",
+      "distances": [
+        "110K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://dromeisevias.gr/en/evia-ultra-trail-en/",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-04-24",
@@ -2796,15 +2867,29 @@
     {
       "date": "2027-05-09",
       "name": "Runkara Yarı Maratonu",
-      "location": "Ankara",
+      "location": "Ankara, Başkent Millet Bahçesi",
       "distances": [
         "5K",
         "10K",
-        "21K"
+        "21K",
+        "Renkli Aile Koşusu"
       ],
       "status": "confirmed",
       "type": "road",
       "link": "https://hadikaydol.com/event/uluslararasi-runkara-yari-maratonu-2027",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-09",
+      "name": "ODTÜ Gençlik Oyunları – METÜ Youth Games",
+      "location": "Ankara, ODTÜ Yerleşkesi",
+      "distances": [
+        "Sprint (TBC)"
+      ],
+      "status": "confirmed",
+      "type": "orienteering",
+      "link": "https://genclikoyunlari.metu.edu.tr/tr/oryantiring",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -3185,6 +3270,17 @@
     },
     {
       "date": "2027-05-29",
+      "name": "Grand Prix Kırıkkale",
+      "location": "Kırıkkale",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/82429dd7-1826-41ef-b4f6-3aea11994cb0",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-29",
       "name": "Gelibolu Orta Mesafe Triatlonu ve Aquatlon Türkiye ve Balkan Şampiyonası",
       "location": "Çanakkale",
       "distances": [],
@@ -3302,6 +3398,28 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://phokaiayarimaratonu.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "Grand Prix Anadolu",
+      "location": "Kırıkkale",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/d05c781d-361c-47b7-86ea-02dcfea6d7ba",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-06-03",
+      "name": "Tour of Anatolia",
+      "location": "Kırıkkale",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/9ba9d568-77a5-431a-8058-02d913a2943e",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -3946,6 +4064,17 @@
       "notes": "🇹🇷"
     },
     {
+      "date": "2027-07-03",
+      "name": "Grand Prix Palandöken ve Ejder 3200",
+      "location": "Erzurum, Palandöken",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/e19f3a90-f6cf-4c7e-a95b-28cb5c9deca7",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
       "date": "2027-07-04",
       "name": "Ultra Trail Cordillera Blanca",
       "location": "Peru",
@@ -3962,6 +4091,17 @@
       "link": "https://utcb.pe/",
       "is_turkey": false,
       "notes": "SKYRACE WS ⚪"
+    },
+    {
+      "date": "2027-07-08",
+      "name": "Tour of Erzurum",
+      "location": "Erzurum",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/b240b0be-ddb4-46de-83dd-373ca0a71c3f",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-07-10",
@@ -4282,6 +4422,28 @@
       "notes": "♥"
     },
     {
+      "date": "2027-08-12",
+      "name": "Tour of Kahramanmaraş",
+      "location": "Kahramanmaraş",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/b8661323-32c7-415d-8bb1-5e854f1d1ed1",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "İstanbul Boğaziçi Triatlonu ve Aquatlonu",
+      "location": "İstanbul",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
       "date": "2027-08-18",
       "name": "Persenk Ultra Marathon",
       "location": "Bulgaristan",
@@ -4297,6 +4459,17 @@
       "link": "https://persenk-ultra.com/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-08-19",
+      "name": "Tour of Ordu",
+      "location": "Ordu",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/8494147a-5471-4a04-805c-c71c708766ba",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-08-20",
@@ -4357,22 +4530,9 @@
       "notes": ""
     },
     {
-      "date": "2027-08-24",
-      "name": "UTMB TDS",
-      "location": "Fransa",
-      "distances": [
-        "148K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://montblanc.utmb.world/races/tds",
-      "is_turkey": false,
-      "notes": ""
-    },
-    {
-      "date": "2027-08-24",
+      "date": "2027-08-22",
       "name": "UTMB MCC",
-      "location": "Fransa",
+      "location": "İsviçre",
       "distances": [
         "40K"
       ],
@@ -4383,7 +4543,20 @@
       "notes": ""
     },
     {
-      "date": "2027-08-25",
+      "date": "2027-08-22",
+      "name": "UTMB TDS",
+      "location": "Fransa-İtalya",
+      "distances": [
+        "148K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://montblanc.utmb.world/races/tds",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-08-23",
       "name": "UTMB ETC",
       "location": "İtalya",
       "distances": [
@@ -4398,7 +4571,7 @@
     {
       "date": "2027-08-25",
       "name": "UTMB CCC",
-      "location": "Fransa",
+      "location": "İtalya-Fransa",
       "distances": [
         "101K"
       ],
@@ -4411,7 +4584,7 @@
     {
       "date": "2027-08-25",
       "name": "UTMB",
-      "location": "Fransa",
+      "location": "Fransa-İtalya-İsviçre-Fransa",
       "distances": [
         "100M"
       ],
@@ -4422,9 +4595,20 @@
       "notes": "*UTMBWS FINALS*RR2016"
     },
     {
+      "date": "2027-08-26",
+      "name": "Tour of Samsun",
+      "location": "Samsun",
+      "distances": [],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://uci-competition.tech.uci.ch/competitions/71766978-d192-4f04-99aa-8c612a98532d",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
       "date": "2027-08-28",
       "name": "UTMB OCC",
-      "location": "İsviçre",
+      "location": "İsviçre-Fransa",
       "distances": [
         "60K"
       ],
@@ -4472,6 +4656,19 @@
       "notes": ""
     },
     {
+      "date": "2027-08-30",
+      "name": "Çanakkale Boğazı Yüzme Yarışması",
+      "location": "Çanakkale",
+      "distances": [
+        "6.5K"
+      ],
+      "status": "confirmed",
+      "type": "swimming",
+      "link": "https://canakkaleyuzmeyarisi.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
       "date": "2027-09-01",
       "name": "Ultra Tour Monte Rosa",
       "location": "İsviçre",
@@ -4486,6 +4683,20 @@
       "link": "https://www.ultratourmonterosa.com/",
       "is_turkey": false,
       "notes": "RR2018♥√"
+    },
+    {
+      "date": "2027-09-02",
+      "name": "Tour of İstanbul",
+      "location": "İstanbul",
+      "distances": [
+        "402",
+        "4K"
+      ],
+      "status": "confirmed",
+      "type": "cycling",
+      "link": "https://tourofistanbul.com.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-09-04",
@@ -5049,7 +5260,7 @@
     },
     {
       "date": "2027-10-14",
-      "name": "Cappadocia Ultra Trail",
+      "name": "Cappadocia Magic Trails",
       "location": "Nevşehir, Ürgüp",
       "distances": [
         "14K",
@@ -5060,9 +5271,9 @@
       ],
       "status": "confirmed",
       "type": "trail",
-      "link": "https://cappadociaultratrail.com/",
+      "link": "https://cappadociamagictrails.com/tr",
       "is_turkey": true,
-      "notes": "🇹🇷 ITRA UTMB INDEX ♥ √RR2025*RR2021RR2019ENVLOG"
+      "notes": "🇹🇷 ITRA UTMB INDEX ♥ √ Cappadocia Ultra Trail isim değiştirdi.RR2025*RR2021RR2019ENVLOG"
     },
     {
       "date": "2027-10-14",
@@ -5105,6 +5316,19 @@
       "link": "https://bigsbackyardultra.com/",
       "is_turkey": false,
       "notes": "♥ √"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "Bosphorun Quarter Marathon – Bebek",
+      "location": "İstanbul, Kuruçeşme",
+      "distances": [
+        "10.5K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://bosphorun.istanbul/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-10-23",
@@ -14029,6 +14253,64 @@
       "link": "https://activitats.corredors.cat/24hores/en/home-eng/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2026-12-13",
+      "name": "Bursa Büyük Atatürk Koşusu",
+      "location": "Bursa",
+      "distances": [
+        "5K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://bursaatletizm.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷YENİ TARİH!"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "Uluslararası Mersin Maratonu",
+      "location": "Mersin",
+      "distances": [
+        "10K",
+        "42K",
+        "Halk Koşusu 5K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.mbbspor.org/uluslar-arasi-mersin-maratonu",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "Mt Fuji Marathon",
+      "location": "Japonya",
+      "distances": [
+        "42K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://mtfujimarathon.com/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2026-12-17",
+      "name": "Run & Recharge Camp",
+      "location": "Muğla, Datça",
+      "distances": [
+        "Ayhan Esen ile 4 gün etaplı koşu kampı",
+        "yoga",
+        "yürüyüş",
+        "yüzme",
+        "seminerler"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.instagram.com/runrechargecamp/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2026-12-19",
