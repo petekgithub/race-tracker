@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T17:39:55.686528",
-  "count": 985,
+  "updated": "2026-12-19T12:50:17.576698",
+  "count": 991,
   "races": [
     {
       "date": "2026-12-18",
@@ -1204,6 +1204,20 @@
       "link": "https://kosu.taf.org.tr/",
       "is_turkey": true,
       "notes": "🇹🇷 (YENİ 🎈)İPTAL!"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "One Run İzmir",
+      "location": "İzmir",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://onerunistanbul.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     },
     {
       "date": "2027-03-21",
@@ -2489,6 +2503,20 @@
     },
     {
       "date": "2027-05-02",
+      "name": "One Run İstanbul",
+      "location": "İstanbul, Yavuz Sultan Selim Köprüsü",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://onerunistanbul.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-02",
       "name": "Fenerbahçe 120. Yıl Koşusu",
       "location": "İstanbul, Fenerbahçe Parkı",
       "distances": [
@@ -2739,6 +2767,46 @@
     },
     {
       "date": "2027-05-08",
+      "name": "Transvulcania",
+      "location": "İspanya, La Palma",
+      "distances": [
+        "7VK",
+        "28K",
+        "48K",
+        "73K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://transvulcania.com/en/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-05-08",
+      "name": "ROC Challenge 50 Miles",
+      "location": "Yunanistan",
+      "distances": [
+        "50M"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://new.rout.gr/el/roc-50-miles/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-05-08",
+      "name": "IRONMAN 70.3 Mallorca",
+      "location": "İspanya",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.ironman.com/races/im703-mallorca",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-05-08",
       "name": "Çeşme Yarı Maratonu",
       "location": "İzmir, Çeşme",
       "distances": [
@@ -2808,35 +2876,6 @@
       "status": "confirmed",
       "type": "cycling",
       "link": "https://www.giroditalia.it/en/",
-      "is_turkey": false,
-      "notes": ""
-    },
-    {
-      "date": "2027-05-08",
-      "name": "Transvulcania",
-      "location": "İspanya, La Palma",
-      "distances": [
-        "7VK",
-        "28K",
-        "48K",
-        "73K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://transvulcania.com/en/",
-      "is_turkey": false,
-      "notes": ""
-    },
-    {
-      "date": "2027-05-08",
-      "name": "ROC Challenge 50 Miles",
-      "location": "Yunanistan",
-      "distances": [
-        "50M"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://new.rout.gr/el/roc-50-miles/",
       "is_turkey": false,
       "notes": ""
     },
@@ -3367,6 +3406,21 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://cadde21k.kadikoy.bel.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "Edremit Yarı Maratonu",
+      "location": "Balıkesir, Edremit",
+      "distances": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.edremityarimaratonu.com/tr",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -4301,6 +4355,19 @@
     },
     {
       "date": "2027-07-25",
+      "name": "Boğaziçi Kıtalararası Yüzme Yarışı – İki Kıta Bir Yarış",
+      "location": "İstanbul, Kuruçeşme",
+      "distances": [
+        "6.5K"
+      ],
+      "status": "confirmed",
+      "type": "swimming",
+      "link": "https://bogazici.olimpiyat.org.tr/tr",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-07-25",
       "name": "The San Francisco Marathon",
       "location": "ABD",
       "distances": [
@@ -4552,6 +4619,17 @@
       "status": "confirmed",
       "type": "trail",
       "link": "https://montblanc.utmb.world/races/tds",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-08-22",
+      "name": "IRONMAN Copenhagen",
+      "location": "Danimarka",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.ironman.com/races/im-copenhagen",
       "is_turkey": false,
       "notes": ""
     },
