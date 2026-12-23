@@ -1,49 +1,7 @@
 {
-  "updated": "2026-12-19T12:50:17.576698",
-  "count": 991,
+  "updated": "2026-12-23T14:29:57.053867",
+  "count": 999,
   "races": [
-    {
-      "date": "2026-12-18",
-      "name": "TOŞ 2. Kademe Yarışları",
-      "location": "Aydın",
-      "distances": [
-        "Orta Mesafe",
-        "Klasik",
-        "Sürat"
-      ],
-      "status": "confirmed",
-      "type": "orienteering",
-      "link": "https://www.oryantiring.org.tr/",
-      "is_turkey": true,
-      "notes": "🇹🇷 √"
-    },
-    {
-      "date": "2026-12-19",
-      "name": "Night Run – Aydos",
-      "location": "İstanbul",
-      "distances": [
-        "4K",
-        "8K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://runnight.org/aydos",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈)"
-    },
-    {
-      "date": "2026-12-20",
-      "name": "Dust Night Run II – Kapalıçarşı",
-      "location": "İstanbul",
-      "distances": [
-        "5K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://runawayzone.com/etkinlik-detay/92-dust-night-run-ii?list=%2Fetkinlikler&listState=f7c9a8d3860cdc0f43c8ac2f619f5419",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
     {
       "date": "2026-12-21",
       "name": "İzmir En Uzun Gece Eğlence Koşusu",
@@ -98,6 +56,19 @@
       "notes": "🇹🇷"
     },
     {
+      "date": "2026-12-24",
+      "name": "İTÜ Gece – O",
+      "location": "İstanbul, İTÜ Ayazağa Kampüsü",
+      "distances": [
+        "Skor O"
+      ],
+      "status": "confirmed",
+      "type": "orienteering",
+      "link": "https://www.instagram.com/p/DhDjNhtIxCr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 √ Yarış değildir."
+    },
+    {
       "date": "2026-12-26",
       "name": "Antalya Ultra",
       "location": "Antalya, Konyaaltı",
@@ -107,7 +78,7 @@
         "22K",
         "33K",
         "57K",
-        "85K"
+        "Çocuk Koşusu"
       ],
       "status": "confirmed",
       "type": "trail",
@@ -158,7 +129,7 @@
       "type": "road",
       "link": "https://taf.org.tr/osmaniye-yari-maratonu-21k-10k-3k-halk-kosusu/",
       "is_turkey": true,
-      "notes": "🇹🇷"
+      "notes": "🇹🇷İPTAL!"
     },
     {
       "date": "2026-12-31",
@@ -345,7 +316,7 @@
       "type": "orienteering",
       "link": "https://www.mco2027.tr/",
       "is_turkey": true,
-      "notes": "🇹🇷 √"
+      "notes": "🇹🇷İPTAL!"
     },
     {
       "date": "2027-01-23",
@@ -733,6 +704,7 @@
         "5K",
         "12K",
         "21K",
+        "23K",
         "47K",
         "82K",
         "126K"
@@ -791,13 +763,14 @@
     {
       "date": "2027-02-28",
       "name": "Forest Run",
-      "location": "Mersin",
+      "location": "Mersin, Mezitli",
       "distances": [
-        "TBC"
+        "10K",
+        "20K"
       ],
       "status": "confirmed",
       "type": "trail",
-      "link": "https://www.zoneproject.co/",
+      "link": "https://apphurra.com/etkinlik/forest-run-mersin",
       "is_turkey": true,
       "notes": "🇹🇷 (YENİ 🎈)"
     },
@@ -1023,6 +996,21 @@
       "link": "https://merrellandesmountainskyrace.cl/",
       "is_turkey": false,
       "notes": "SKYRACE WS ⚪"
+    },
+    {
+      "date": "2027-03-13",
+      "name": "Mytilene Half Marathon of Love",
+      "location": "Yunanistan, Midilli Adası",
+      "distances": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://aegeanevents.gr/",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-03-14",
@@ -2136,6 +2124,19 @@
     },
     {
       "date": "2027-04-23",
+      "name": "Night Challenge #Kemeraltı",
+      "location": "İzmir, Kemeraltı",
+      "distances": [
+        "5K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://apphurra.com/etkinlik/night-challenge-kemeralti",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2027-04-23",
       "name": "Babadağ Ultra Trail",
       "location": "Muğla, Fethiye",
       "distances": [
@@ -2268,7 +2269,7 @@
       ],
       "status": "confirmed",
       "type": "trail",
-      "link": "https://www.miutmadeira.com/",
+      "link": "https://miutmadeira.com/",
       "is_turkey": false,
       "notes": "*WTM* ♥"
     },
@@ -2417,19 +2418,6 @@
       "notes": "*UTMBWS*"
     },
     {
-      "date": null,
-      "name": "Night Challenge",
-      "location": "İzmir, Kemeraltı",
-      "distances": [
-        "5K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.limitsensin.org/#parkurlar",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈)"
-    },
-    {
       "date": "2027-05-01",
       "name": "Amorgos Trail Challenge",
       "location": "Yunanistan, Amorgos Adası",
@@ -2542,6 +2530,21 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://troyamaratonu.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "Konya Yarı Maratonu",
+      "location": "Konya",
+      "distances": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.konyayarimaraton.com/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -2665,7 +2668,7 @@
     },
     {
       "date": "2027-05-05",
-      "name": "Innsbruck Alpine Trail",
+      "name": "Innsbruck Alpine TrailRun Festival",
       "location": "Avusturya",
       "distances": [
         "7KVK",
@@ -3186,6 +3189,23 @@
       "link": "https://runcarettarun.com/",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "Rhodo Rock",
+      "location": "Bulgaristan, Momchilgrad",
+      "distances": [
+        "9K",
+        "21K",
+        "42K",
+        "60K",
+        "88K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.rhodo-rock.com/en",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-05-22",
@@ -3713,6 +3733,19 @@
     },
     {
       "date": "2027-06-12",
+      "name": "South Downs Way 100",
+      "location": "İngiltere",
+      "distances": [
+        "100M"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.centurionrunning.com/races/south-downs-way-100-2027",
+      "is_turkey": false,
+      "notes": "*WTM*"
+    },
+    {
+      "date": "2027-06-12",
       "name": "Sapanca Ultra Marathon",
       "location": "Sakarya, Sapanca Tepe",
       "distances": [
@@ -4058,6 +4091,24 @@
       "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
+      "date": "2027-07-01",
+      "name": "Quebec Mega Trail",
+      "location": "Kanada",
+      "distances": [
+        "18K",
+        "25K",
+        "32K",
+        "50K",
+        "80K",
+        "135K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://ultratrailcanada.com/en/",
+      "is_turkey": false,
+      "notes": "*WTM*"
+    },
+    {
       "date": "2027-07-02",
       "name": "Tour de FRANCE",
       "location": "İskoçya, Fransa",
@@ -4206,6 +4257,24 @@
       "link": "https://verbier.utmb.world/",
       "is_turkey": false,
       "notes": "*UTMBWS*"
+    },
+    {
+      "date": "2027-07-10",
+      "name": "ULTRA-TRAIL CHONGLI",
+      "location": "Çin",
+      "distances": [
+        "10K",
+        "28K",
+        "53K",
+        "73K",
+        "100K",
+        "168K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://chongli168ultratrail.com/",
+      "is_turkey": false,
+      "notes": "*WTM*"
     },
     {
       "date": "2027-07-14",
@@ -4982,7 +5051,7 @@
     },
     {
       "date": "2027-09-18",
-      "name": "Transalpine Run",
+      "name": "Trans Alpine Run",
       "location": "İsviçre",
       "distances": [
         "7 etaplı 250K (Team",
@@ -5643,6 +5712,24 @@
       "link": "https://www.latmosultra.org/",
       "is_turkey": true,
       "notes": "🇹🇷RR2019VLOG2019"
+    },
+    {
+      "date": "2027-11-19",
+      "name": "RMB Ultra Trail Cape Town",
+      "location": "Güney Afrika",
+      "distances": [
+        "16K",
+        "23K",
+        "35K",
+        "55K",
+        "100K",
+        "100M"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.ultratrailcapetown.com/",
+      "is_turkey": false,
+      "notes": "*WTM* ♥"
     },
     {
       "date": "2027-11-19",
@@ -14391,6 +14478,35 @@
       "notes": "🇹🇷"
     },
     {
+      "date": "2026-12-18",
+      "name": "TOŞ 2. Kademe Yarışları",
+      "location": "Aydın",
+      "distances": [
+        "Orta Mesafe",
+        "Klasik",
+        "Sürat"
+      ],
+      "status": "confirmed",
+      "type": "orienteering",
+      "link": "https://www.oryantiring.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 √"
+    },
+    {
+      "date": "2026-12-19",
+      "name": "Night Run – Aydos",
+      "location": "İstanbul",
+      "distances": [
+        "4K",
+        "8K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://runnight.org/aydos",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
       "date": "2026-12-19",
       "name": "Dark Run İstanbul",
       "location": "İstanbul, Ataköy Atletizm Pisti",
@@ -14402,6 +14518,19 @@
       "link": "https://kosu.taf.org.tr/",
       "is_turkey": true,
       "notes": "🇹🇷 (YENİ 🎈)İPTAL!"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "Dust Night Run II – Kapalıçarşı",
+      "location": "İstanbul",
+      "distances": [
+        "5K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://runawayzone.com/etkinlik-detay/92-dust-night-run-ii?list=%2Fetkinlikler&listState=f7c9a8d3860cdc0f43c8ac2f619f5419",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     }
   ]
 }
