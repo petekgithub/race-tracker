@@ -1,73 +1,7 @@
 {
-  "updated": "2026-12-23T14:29:57.053867",
-  "count": 999,
+  "updated": "2026-12-26T13:50:22.145395",
+  "count": 1005,
   "races": [
-    {
-      "date": "2026-12-21",
-      "name": "İzmir En Uzun Gece Eğlence Koşusu",
-      "location": "İzmir",
-      "distances": [
-        "8",
-        "5K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.maratonizmir.org/tr/yarisma?id=90",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-12-21",
-      "name": "Ankara En Uzun Gece Koşusu",
-      "location": "Ankara, Eymir Gölü",
-      "distances": [
-        "10K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.gundonumu.com/aralik/",
-      "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈)"
-    },
-    {
-      "date": "2026-12-21",
-      "name": "Adana En Uzun Gece Koşusu",
-      "location": "Adana",
-      "distances": [
-        "8K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.hermesentry.com/r/21-aralik-gece-kosusu",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "Şehit Asteğmen Kubilay Yol Koşusu",
-      "location": "İzmir, Menemen",
-      "distances": [
-        "10K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://www.maratonizmir.org/#",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-12-24",
-      "name": "İTÜ Gece – O",
-      "location": "İstanbul, İTÜ Ayazağa Kampüsü",
-      "distances": [
-        "Skor O"
-      ],
-      "status": "confirmed",
-      "type": "orienteering",
-      "link": "https://www.instagram.com/p/DhDjNhtIxCr/",
-      "is_turkey": true,
-      "notes": "🇹🇷 √ Yarış değildir."
-    },
     {
       "date": "2026-12-26",
       "name": "Antalya Ultra",
@@ -321,7 +255,7 @@
     {
       "date": "2027-01-23",
       "name": "TOŞ 3. Kademe Yarışları",
-      "location": "Muğla",
+      "location": "Muğla, Menteşe",
       "distances": [
         "Orta Mesafe",
         "Sürat"
@@ -600,6 +534,19 @@
       "link": "https://www.aravaiparunning.com/blackcanyon/",
       "is_turkey": false,
       "notes": "*WTM*"
+    },
+    {
+      "date": "2027-02-14",
+      "name": "Avcılar Couple Run",
+      "location": "İstanbul, Avcılar",
+      "distances": [
+        "8K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.couplerun.com.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-02-14",
@@ -2478,7 +2425,7 @@
     {
       "date": "2027-05-02",
       "name": "Fast5 Bebek 10K",
-      "location": "İstanbul",
+      "location": "İstanbul, Bebek",
       "distances": [
         "5K",
         "10K"
@@ -3240,6 +3187,20 @@
     },
     {
       "date": "2027-05-23",
+      "name": "Fast5 Karşıyaka 10K",
+      "location": "İzmir, Karşıyaka",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://runawayzone.com/etkinlik-detay/102-fast5-karsiyaka-10k-2027",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2027-05-23",
       "name": "10K Paris",
       "location": "Fransa",
       "distances": [
@@ -3728,6 +3689,22 @@
       "status": "confirmed",
       "type": "trail",
       "link": "https://tirilyeultra.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-06-12",
+      "name": "Gölpazarı Ultra Trail",
+      "location": "Bilecik",
+      "distances": [
+        "8K",
+        "16K",
+        "30K",
+        "80K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.instagram.com/golpazariultratrail/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -4778,6 +4755,21 @@
     },
     {
       "date": "2027-08-29",
+      "name": "Edirne Yarı Maratonu",
+      "location": "Edirne",
+      "distances": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://edirnemaratonu.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-08-29",
       "name": "Sydney Marathon",
       "location": "Avustralya, Sidney",
       "distances": [
@@ -4879,21 +4871,6 @@
       "link": "https://kyzikosultra.com/",
       "is_turkey": true,
       "notes": "🇹🇷RR2019VLOG2019"
-    },
-    {
-      "date": "2027-09-05",
-      "name": "Edirne Yarı Maratonu",
-      "location": "Edirne",
-      "distances": [
-        "5K",
-        "10K",
-        "21K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://edirnemaratonu.org.tr/",
-      "is_turkey": true,
-      "notes": "🇹🇷"
     },
     {
       "date": "2027-09-04",
@@ -5259,6 +5236,19 @@
       "link": "https://www.bmw-berlin-marathon.com/en/",
       "is_turkey": false,
       "notes": "Abbott World Marathon Majors"
+    },
+    {
+      "date": null,
+      "name": "Samson Dağı Ultra Maratonu",
+      "location": "Aydın, Söke",
+      "distances": [
+        "TBC"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.instagram.com/bravorun/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-10-01",
@@ -5765,6 +5755,20 @@
       "notes": "🇹🇷"
     },
     {
+      "date": "2027-11-21",
+      "name": "Gazi Yarı Maratonu",
+      "location": "Gaziantep",
+      "distances": [
+        "10K",
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://gaziyarimaratonu.gaziantep.bel.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
       "date": "2027-11-26",
       "name": "İstanbul Adventure Race",
       "location": "İstanbul, Sarıyer",
@@ -5789,6 +5793,22 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://www.firenzemarathon.it/en/home-en/",
+      "is_turkey": false,
+      "notes": ""
+    },
+    {
+      "date": "2027-12-04",
+      "name": "Prosecco Running Festival",
+      "location": "İtalya, Vidor",
+      "distances": [
+        "10K",
+        "21K",
+        "42K",
+        "51K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.prosecco.run/en/",
       "is_turkey": false,
       "notes": ""
     },
@@ -14531,6 +14551,72 @@
       "link": "https://runawayzone.com/etkinlik-detay/92-dust-night-run-ii?list=%2Fetkinlikler&listState=f7c9a8d3860cdc0f43c8ac2f619f5419",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "İzmir En Uzun Gece Eğlence Koşusu",
+      "location": "İzmir",
+      "distances": [
+        "8",
+        "5K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.maratonizmir.org/tr/yarisma?id=90",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Ankara En Uzun Gece Koşusu",
+      "location": "Ankara, Eymir Gölü",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.gundonumu.com/aralik/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Adana En Uzun Gece Koşusu",
+      "location": "Adana",
+      "distances": [
+        "8K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.hermesentry.com/r/21-aralik-gece-kosusu",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Şehit Asteğmen Kubilay Yol Koşusu",
+      "location": "İzmir, Menemen",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.maratonizmir.org/#",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "İTÜ Gece – O",
+      "location": "İstanbul, İTÜ Ayazağa Kampüsü",
+      "distances": [
+        "Skor O"
+      ],
+      "status": "confirmed",
+      "type": "orienteering",
+      "link": "https://www.instagram.com/p/DhDjNhtIxCr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 √ Yarış değildir."
     }
   ]
 }
