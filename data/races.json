@@ -1,83 +1,7 @@
 {
-  "updated": "2026-12-26T13:50:22.145395",
-  "count": 1005,
+  "updated": "2026-12-30T14:47:10.471476",
+  "count": 1008,
   "races": [
-    {
-      "date": "2026-12-26",
-      "name": "Antalya Ultra",
-      "location": "Antalya, Konyaaltı",
-      "distances": [
-        "5K",
-        "12K",
-        "22K",
-        "33K",
-        "57K",
-        "Çocuk Koşusu"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "http://www.antalyaultra.org/",
-      "is_turkey": true,
-      "notes": "🇹🇷 UTMB INDEXRR2025*"
-    },
-    {
-      "date": "2026-12-27",
-      "name": "Büyük Atatürk Koşusu",
-      "location": "Ankara, Dikmen – Gar",
-      "distances": [
-        "10K"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://kosu.taf.org.tr/yarisma_detay.php?id=104",
-      "is_turkey": true,
-      "notes": "🇹🇷 √"
-    },
-    {
-      "date": "2026-12-27",
-      "name": "Gazi Atatürk Dağ Koşusu",
-      "location": "İzmir, Gaziemir",
-      "distances": [
-        "12",
-        "5K"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://www.gaziatadagkosusu.com/",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2026-12-27",
-      "name": "Osmaniye Yarı Maratonu",
-      "location": "Osmaniye",
-      "distances": [
-        "3K Halk Koşusu",
-        "10K",
-        "21K",
-        "Çocuk",
-        "Özel bireyler Koşusu",
-        "Baby Run"
-      ],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://taf.org.tr/osmaniye-yari-maratonu-21k-10k-3k-halk-kosusu/",
-      "is_turkey": true,
-      "notes": "🇹🇷İPTAL!"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "Yılbaşı Koşu Kampı",
-      "location": "Antalya, Adrasan",
-      "distances": [
-        "4 günde 55K koşu kampı"
-      ],
-      "status": "confirmed",
-      "type": "trail",
-      "link": "https://www.hermesentry.com/r/yilbasi-kosu-kampi",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
     {
       "date": null,
       "name": "🎄 MUTLU, KOŞU İLE DOPDOLU YILLAAAAR! 🎄",
@@ -335,6 +259,20 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://taf.org.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-01-31",
+      "name": "Bakırköy 10K – Kış Koşusu",
+      "location": "İstanbul, Bakırköy, Yeşilköy Marina",
+      "distances": [
+        "10K",
+        "Çocuk Koşusu"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.bakirkoy10k.com/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -2180,8 +2118,9 @@
     {
       "date": "2027-04-24",
       "name": "Istanbul 5 days -Adalar",
-      "location": "İstanbul",
+      "location": "İstanbul, Heybeliada, Büyükada",
       "distances": [
+        "Sprint",
         "Sprint"
       ],
       "status": "confirmed",
@@ -2531,13 +2470,13 @@
       "name": "Kremna Sky Run",
       "location": "Burdur, Bucak",
       "distances": [
-        "5K",
-        "10K",
-        "20K"
+        "7K",
+        "14K",
+        "30K"
       ],
       "status": "confirmed",
       "type": "trail",
-      "link": "https://www.instagram.com/kremnaskyrun/",
+      "link": "https://kremnaskyrun.com/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -3573,7 +3512,7 @@
     {
       "date": "2027-06-05",
       "name": "Endurance Run",
-      "location": "İzmir",
+      "location": "İzmir, Çiğli, Sasalı Kent Ormanı",
       "distances": [
         "3H",
         "3H gece",
@@ -3583,9 +3522,9 @@
       ],
       "status": "confirmed",
       "type": "trail",
-      "link": "https://www.instagram.com/sasaliendurancerun",
+      "link": "https://endurancerun.com.tr/tr",
       "is_turkey": true,
-      "notes": "🇹🇷 (YENİ 🎈) Detaylar henüz açıklanmadı."
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-06-05",
@@ -3704,7 +3643,7 @@
       ],
       "status": "confirmed",
       "type": "trail",
-      "link": "https://www.instagram.com/golpazariultratrail/",
+      "link": "https://golpazariultratrail.com.tr/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -3905,6 +3844,19 @@
       "link": "https://garminmountainfestival.com/en/races-garmin-epic-trail/",
       "is_turkey": false,
       "notes": ""
+    },
+    {
+      "date": "2027-06-20",
+      "name": "Ankara En Uzun Gündüz Koşusu",
+      "location": "Ankara, Eymir",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.hermesentry.com/en/r/1-ankara-en-uzun-gunduz-kosusu/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
     },
     {
       "date": "2027-06-23",
@@ -4137,7 +4089,7 @@
         "13K",
         "28K",
         "53K",
-        "Halk Yürüyüşü"
+        "Çocuk Koşusu"
       ],
       "status": "confirmed",
       "type": "trail",
@@ -5850,6 +5802,24 @@
       "link": "https://www.maratonizmir.org/#",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Antalya Ultra",
+      "location": "Antalya, Konyaaltı",
+      "distances": [
+        "5K",
+        "12K",
+        "22K",
+        "33K",
+        "57K",
+        "Çocuk Koşusu"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "http://www.antalyaultra.org/",
+      "is_turkey": true,
+      "notes": "🇹🇷RR2025*"
     },
     {
       "date": "2027-12-26",
@@ -14617,6 +14587,82 @@
       "link": "https://www.instagram.com/p/DhDjNhtIxCr/",
       "is_turkey": true,
       "notes": "🇹🇷 √ Yarış değildir."
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Antalya Ultra",
+      "location": "Antalya, Konyaaltı",
+      "distances": [
+        "5K",
+        "12K",
+        "22K",
+        "33K",
+        "57K",
+        "Çocuk Koşusu"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "http://www.antalyaultra.org/",
+      "is_turkey": true,
+      "notes": "🇹🇷 UTMB INDEXRR2025*"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Büyük Atatürk Koşusu",
+      "location": "Ankara, Dikmen – Gar",
+      "distances": [
+        "10K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://kosu.taf.org.tr/yarisma_detay.php?id=104",
+      "is_turkey": true,
+      "notes": "🇹🇷 √"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Gazi Atatürk Dağ Koşusu",
+      "location": "İzmir, Gaziemir",
+      "distances": [
+        "12",
+        "5K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.gaziatadagkosusu.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Osmaniye Yarı Maratonu",
+      "location": "Osmaniye",
+      "distances": [
+        "3K Halk Koşusu",
+        "10K",
+        "21K",
+        "Çocuk",
+        "Özel bireyler Koşusu",
+        "Baby Run"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://taf.org.tr/osmaniye-yari-maratonu-21k-10k-3k-halk-kosusu/",
+      "is_turkey": true,
+      "notes": "🇹🇷İPTAL!"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Yılbaşı Koşu Kampı",
+      "location": "Antalya, Adrasan",
+      "distances": [
+        "4 günde 55K koşu kampı"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.hermesentry.com/r/yilbasi-kosu-kampi",
+      "is_turkey": true,
+      "notes": "🇹🇷"
     }
   ]
 }
