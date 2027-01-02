@@ -1,18 +1,7 @@
 {
-  "updated": "2026-12-30T14:47:10.471476",
-  "count": 1008,
+  "updated": "2027-01-02T14:07:36.257110",
+  "count": 1020,
   "races": [
-    {
-      "date": null,
-      "name": "🎄 MUTLU, KOŞU İLE DOPDOLU YILLAAAAR! 🎄",
-      "location": "",
-      "distances": [],
-      "status": "confirmed",
-      "type": "other",
-      "link": null,
-      "is_turkey": false,
-      "notes": ""
-    },
     {
       "date": "2027-01-07",
       "name": "Osmaniye Karacaoğlanoğlu Koşusu",
@@ -483,6 +472,20 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://www.couplerun.com.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2027-02-14",
+      "name": "Night Challenge #Antalya",
+      "location": "Antalya",
+      "distances": [
+        "5K",
+        "5K Çiftler"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://apphurra.com/etkinlik/night-challenge-antalya",
       "is_turkey": true,
       "notes": "🇹🇷 (YENİ 🎈)"
     },
@@ -1033,6 +1036,17 @@
     },
     {
       "date": "2027-03-19",
+      "name": "Duatlon Türkiye Kupası",
+      "location": "TBC",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-03-19",
       "name": "Sciacche Trail – Cinque Terre Ultra Trail",
       "location": "İtalya",
       "distances": [
@@ -1084,7 +1098,8 @@
       "location": "İzmir",
       "distances": [
         "5K",
-        "10K"
+        "10K",
+        "21K"
       ],
       "status": "confirmed",
       "type": "road",
@@ -1576,6 +1591,17 @@
     },
     {
       "date": "2027-04-09",
+      "name": "Serik Triatlonu  Türkiye Kupası",
+      "location": "Antalya",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-04-09",
       "name": "Hiroshima Ultra-Trail by UTMB",
       "location": "Japonya",
       "distances": [
@@ -2059,6 +2085,17 @@
     },
     {
       "date": "2027-04-23",
+      "name": "Çaycuma Duatlonu Türkiye Kupası Finali",
+      "location": "Zonguldak",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-04-23",
       "name": "Grand Raid Ventoux by UTMB",
       "location": "Fransa",
       "distances": [
@@ -2289,6 +2326,17 @@
     },
     {
       "date": "2027-04-30",
+      "name": "Çeşme Triatlonu",
+      "location": "İzmir",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-04-30",
       "name": "Oh Meu Deus by UTMB",
       "location": "Portekiz",
       "distances": [
@@ -2317,17 +2365,6 @@
       "link": "https://www.instagram.com/amorgostrail_gr/",
       "is_turkey": false,
       "notes": ""
-    },
-    {
-      "date": "2027-05-01",
-      "name": "Çeşme Triatlonu",
-      "location": "İzmir",
-      "distances": [],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
-      "is_turkey": true,
-      "notes": "🇹🇷"
     },
     {
       "date": "2027-05-01",
@@ -2381,7 +2418,8 @@
       "location": "İstanbul, Yavuz Sultan Selim Köprüsü",
       "distances": [
         "5K",
-        "10K"
+        "10K",
+        "21K"
       ],
       "status": "confirmed",
       "type": "road",
@@ -3170,6 +3208,17 @@
     },
     {
       "date": "2027-05-28",
+      "name": "Gelibolu Orta Mesafe Triatlonu ve Aquatlon Türkiye ve Balkan Şampiyonası",
+      "location": "Çanakkale",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-05-28",
       "name": "Trans Balkan Race",
       "location": "İtalya – Karadağ",
       "distances": [
@@ -3235,17 +3284,6 @@
       "status": "confirmed",
       "type": "cycling",
       "link": "https://uci-competition.tech.uci.ch/competitions/82429dd7-1826-41ef-b4f6-3aea11994cb0",
-      "is_turkey": true,
-      "notes": "🇹🇷"
-    },
-    {
-      "date": "2027-05-29",
-      "name": "Gelibolu Orta Mesafe Triatlonu ve Aquatlon Türkiye ve Balkan Şampiyonası",
-      "location": "Çanakkale",
-      "distances": [],
-      "status": "confirmed",
-      "type": "road",
-      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -3954,6 +3992,22 @@
     },
     {
       "date": "2027-06-26",
+      "name": "Büyükşehir Kocaeli Ultra",
+      "location": "Kocaeli, Kartepe Kuzuyayla",
+      "distances": [
+        "6K",
+        "15K",
+        "30K",
+        "50K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.kocaeliultra.com/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-06-26",
       "name": "Olympus Marathon",
       "location": "Yunanistan",
       "distances": [
@@ -4173,6 +4227,17 @@
     },
     {
       "date": "2027-07-09",
+      "name": "Eğirdir Triatlonu Türkiye  Kupası",
+      "location": "Isparta",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-07-09",
       "name": "Ultra Trail Verbier St Bernard by UTMB",
       "location": "İsviçre",
       "distances": [
@@ -4381,6 +4446,17 @@
     },
     {
       "date": "2027-07-30",
+      "name": "Akçakoca Duatlonu Türkiye Finali",
+      "location": "Düzce",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-07-30",
       "name": "Salomon Golden Trail Series – Pitz Alpine Glacier Trail",
       "location": "Avusturya, Tyrol",
       "distances": [
@@ -4498,7 +4574,7 @@
       "notes": "🇹🇷"
     },
     {
-      "date": "2027-08-14",
+      "date": "2027-08-13",
       "name": "İstanbul Boğaziçi Triatlonu ve Aquatlonu",
       "location": "İstanbul",
       "distances": [],
@@ -4786,6 +4862,17 @@
       "status": "confirmed",
       "type": "cycling",
       "link": "https://tourofistanbul.com.tr/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-09-03",
+      "name": "2027 World Triathlon Development Regional Cup Adana &Yaş Grupları Türkiye Kupası",
+      "location": "Adana",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -5087,6 +5174,17 @@
     },
     {
       "date": "2027-09-24",
+      "name": "Mudanya Triatlonu Türkiye Finali & Karışık Bayrak TürkiyeŞampiyonası",
+      "location": "Bursa",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-09-24",
       "name": "Taurus Adventure Race",
       "location": "Antalya, Alanya",
       "distances": [
@@ -5231,6 +5329,22 @@
       "status": "confirmed",
       "type": "trail",
       "link": "https://www.beypazariultra.org/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "Çenedağ Ultra Trail",
+      "location": "İzmit, Derince",
+      "distances": [
+        "5K",
+        "14K",
+        "21K",
+        "48K"
+      ],
+      "status": "confirmed",
+      "type": "trail",
+      "link": "https://www.cenedagultratrail.org/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -5416,6 +5530,17 @@
       "status": "confirmed",
       "type": "road",
       "link": "https://bosphorun.istanbul/",
+      "is_turkey": true,
+      "notes": "🇹🇷"
+    },
+    {
+      "date": "2027-10-22",
+      "name": "2027 World Triathlon Para Series & Europe Triathlon Cup& Alanya Triatlonu Yaş Grupları Türkiye Finali",
+      "location": "Antalya",
+      "distances": [],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://portal.triatlon.org.tr/tr/portal/list/",
       "is_turkey": true,
       "notes": "🇹🇷"
     },
@@ -5733,6 +5858,19 @@
       "link": "https://www.maceraekibi.com/etkinlikler",
       "is_turkey": true,
       "notes": "🇹🇷 (YENİ 🎈)"
+    },
+    {
+      "date": "2027-11-28",
+      "name": "1/2 Marathon Sevilla",
+      "location": "İspanya, Sevilla",
+      "distances": [
+        "21K"
+      ],
+      "status": "confirmed",
+      "type": "road",
+      "link": "https://www.mediomaratondesevilla.es/",
+      "is_turkey": false,
+      "notes": ""
     },
     {
       "date": "2027-11-28",
@@ -14652,7 +14790,7 @@
       "notes": "🇹🇷İPTAL!"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-12-31",
       "name": "Yılbaşı Koşu Kampı",
       "location": "Antalya, Adrasan",
       "distances": [
@@ -14663,6 +14801,17 @@
       "link": "https://www.hermesentry.com/r/yilbasi-kosu-kampi",
       "is_turkey": true,
       "notes": "🇹🇷"
+    },
+    {
+      "date": null,
+      "name": "🎄 MUTLU, KOŞU İLE DOPDOLU YILLAAAAR! 🎄",
+      "location": "",
+      "distances": [],
+      "status": "confirmed",
+      "type": "other",
+      "link": null,
+      "is_turkey": false,
+      "notes": ""
     }
   ]
 }
